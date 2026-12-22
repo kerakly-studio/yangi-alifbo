@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_row_on">On</string>
+    <string name="voice_row_off">Off</string>
+    <string name="voice_unsupported">Not supported on this device</string>
+    <string name="voice_row_title">Voice typing (Beta)</string>
+    <string name="voice_title">Voice typing</string>
+    <string name="voice_switch_title">Turn on voice typing</string>
+    <string name="voice_privacy_note">Your voice is processed only on your phone and is never sent anywhere.</string>
+    <string name="voice_model_group">Model</string>
+    <string name="voice_state_missing">Not downloaded</string>
+    <string name="voice_state_downloading">Downloading %1$d%%</string>
+    <string name="voice_state_waiting">Waiting for network…</string>
+    <string name="voice_state_ready">Ready, %1$s</string>
+    <string name="voice_state_failed">Download failed: %1$s</string>
+    <string name="voice_state_corrupt">The file is damaged (SHA-256 mismatch). Please try again.</string>
+    <string name="voice_size_mb">%1$d MB</string>
+    <string name="voice_download">Download</string>
+    <string name="voice_cancel">Cancel</string>
+    <string name="voice_delete">Delete model</string>
+    <string name="voice_delete_confirm_title">Delete the model?</string>
+    <string name="voice_delete_confirm_body">This frees the space. Voice typing will not work until you download the model again.</string>
+    <string name="voice_delete_confirm_yes">Delete</string>
+    <string name="voice_dialog_cancel">Cancel</string>
+    <string name="voice_wifi_title">Not on Wi-Fi</string>
+    <string name="voice_wifi_body">The model is about %1$s. Download over mobile data?</string>
+    <string name="voice_wifi_continue">Download</string>
+    <string name="voice_wifi_wait">Wait for Wi-Fi</string>
+    <string name="voice_mic_denied_title">Microphone permission needed</string>
+    <string name="voice_mic_denied_body">Voice typing needs the microphone. Allow it in the system settings.</string>
+    <string name="voice_mic_open_settings">Open settings</string>
+    <string name="voice_needs_model">Download the model first to turn this on.</string>
+    <string name="voice_credit">Speech recognition: tinyasr (GPL-3.0)</string>
+</resources>

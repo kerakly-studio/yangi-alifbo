@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablets: the keyboard is a centred plate (LargeScreen), so its keys are about as wide as a
+         phone's, and the rows are a little shorter than on a phone.
+         Every size the keyboard uses is set here on purpose: a tablet in landscape also matches
+         values-land, which would otherwise hand it the phone-landscape label, icon and gap sizes. -->
+    <dimen name="kb_row_height_compact">44dp</dimen>
+    <dimen name="kb_row_height_normal">50dp</dimen>
+    <dimen name="kb_row_height_tall">56dp</dimen>
+    <dimen name="kb_row_height_xtall">60dp</dimen>
+    <dimen name="kb_key_gap">8dp</dimen>
+    <dimen name="kb_row_gap">12dp</dimen>
+    <dimen name="kb_label_size">24sp</dimen>
+    <dimen name="kb_functional_label_size">16sp</dimen>
+    <dimen name="kb_hint_size">13sp</dimen>
+    <dimen name="kb_icon_size">24dp</dimen>
+    <dimen name="kb_cursor_step">18dp</dimen>
+    <dimen name="kb_word_delete_step">48dp</dimen>
+    <dimen name="kb_side_padding">16dp</dimen>
+    <!-- A palette cell as wide as a plate key would make the finger travel for nothing. -->
+    <dimen name="kb_popup_cell_max">72dp</dimen>
+</resources>

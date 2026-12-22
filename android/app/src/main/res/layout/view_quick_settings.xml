@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Sezish" group: the three everyday toggles that need no explanation. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/Widget.App.GroupHeader"
+        android:text="@string/settings_group_feel" />
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Widget.App.Card.Group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <include android:id="@+id/hapticsRow" layout="@layout/item_switch_row" />
+
+            <com.google.android.material.divider.MaterialDivider style="@style/Widget.App.RowDivider" />
+
+            <include android:id="@+id/soundRow" layout="@layout/item_switch_row" />
+
+            <com.google.android.material.divider.MaterialDivider style="@style/Widget.App.RowDivider" />
+
+            <include android:id="@+id/numberRowRow" layout="@layout/item_switch_row" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

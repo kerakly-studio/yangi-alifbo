@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Symbols Outlined "edit_note", tinted by the settings row. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M120,720v-80h280v80L120,720ZM120,560v-80h440v80L120,560ZM120,400v-80h440v80L120,400ZM560,880v-123l221,-220q9,-9 20,-13t22,-4q12,0 23,4.500t20,13.500l37,37q9,9 13,20t4,22q0,11 -4.500,22.500T862,700L683,880L560,880ZM660,820h38l121,-122 -18,-19 -19,-18 -122,121v38ZM800,680 L780,660 L820,700 L800,680Z" />
+</vector>

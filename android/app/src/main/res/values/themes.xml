@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.YangiAlifbo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <!-- The bar is the light surface colour: dark clock and icons on it. values-night turns it off. -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Dialogs raised from the input method, attached to the input view's window. -->
+    <style name="Theme.YangiAlifbo.Dialog" parent="Theme.Material3.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/brand_primary</item>
+    </style>
+</resources>

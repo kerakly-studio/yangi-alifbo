@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IME declaration: two Uzbek subtypes (Latin and Cyrillic) mirror our language; switching to the next IME is supported. -->
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="uz.yangialifbo.keyboard.ui.MainActivity"
+    android:supportsSwitchingToNextInputMethod="true">
+    <subtype
+        android:icon="@mipmap/ic_launcher"
+        android:imeSubtypeLocale="uz"
+        android:languageTag="uz-Latn"
+        android:imeSubtypeMode="keyboard"
+        android:imeSubtypeExtraValue="lang=uz_new"
+        android:isAsciiCapable="false"
+        android:label="@string/subtype_label_uz" />
+    <subtype
+        android:icon="@mipmap/ic_launcher"
+        android:imeSubtypeLocale="uz"
+        android:languageTag="uz-Cyrl"
+        android:imeSubtypeMode="keyboard"
+        android:imeSubtypeExtraValue="lang=uz_cyrl"
+        android:isAsciiCapable="false"
+        android:label="@string/subtype_label_uz_cyrl" />
+</input-method>

@@ -1,0 +1,6 @@
+# Copy this file to key.properties and fill in the real values.
+# key.properties itself is gitignored — never commit it or the .jks file.
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=yangialifbo
+storeFile=/absolute/path/to/yangi-alifbo-release.jks

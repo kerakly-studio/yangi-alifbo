@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small title above a card (as a grouped-list section header on iOS). -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/card_padding"
+    android:paddingTop="16dp"
+    android:paddingEnd="@dimen/card_padding"
+    android:paddingBottom="6dp"
+    android:textAppearance="@style/TextAppearance.App.Caption" />

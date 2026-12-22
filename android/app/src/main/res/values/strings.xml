@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default (Uzbek) UI strings. -->
+<resources>
+    <string name="app_name">Yangi alifbo</string>
+    <string name="ime_label">Yangi alifbo klaviaturasi</string>
+    <string name="subtype_label_uz">Yangi oʻzbek lotin alifbosi</string>
+    <string name="subtype_label_uz_cyrl">Ўзбек кирилл алифбоси</string>
+
+    <!-- Keyboard -->
+    <string name="keyboard_space_label">UZ</string>
+    <string name="ime_action_search">Qidirish</string>
+    <string name="ime_action_next">Keyingi</string>
+    <string name="ime_action_previous">Oldingi</string>
+    <string name="ime_action_send">Yuborish</string>
+    <string name="ime_action_done">Bajarildi</string>
+    <string name="ime_action_go">Oʻtish</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Yangi alifbo klaviaturasi</string>
+    <string name="setup_subtitle">Yangi oʻzbek lotin alifbosi uchun tizim klaviaturasi. Uni yoqish uchun uch qadam.</string>
+    <string name="setup_step_1_title">1-qadam. Klaviaturani yoqing</string>
+    <string name="setup_step_1_body">Tizim sozlamalarida \"Yangi alifbo\" klaviaturasini faollashtiring.</string>
+    <string name="setup_step_1_action">Sozlamalarni ochish</string>
+    <string name="setup_step_2_title">2-qadam. Klaviaturani tanlang</string>
+    <string name="setup_step_2_body">Klaviatura roʻyxatidan \"Yangi alifbo\" ni joriy klaviatura qilib belgilang.</string>
+    <string name="setup_step_2_action">Klaviaturani tanlash</string>
+    <string name="setup_step_3_title">3-qadam. Sinab koʻring</string>
+    <string name="setup_step_3_body">Quyidagi maydonga yozib koʻring.</string>
+    <string name="setup_test_hint">Bu yerda yozib koʻring</string>
+    <string name="setup_status_enabled">Klaviatura yoqilgan</string>
+    <string name="setup_status_disabled">Klaviatura hali yoqilmagan</string>
+    <string name="setup_status_active">Klaviatura joriy, tayyor</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="settings_haptics">Tebranish</string>
+    <string name="settings_haptics_summary">Har bosishda yengil tebranish</string>
+    <string name="settings_sound">Klavisha ovozi</string>
+    <string name="settings_sound_summary">Bosilganda qisqa ovoz</string>
+    <string name="settings_number_row">Raqamlar qatori</string>
+    <string name="settings_double_space">Ikki marta probel nuqta qoʻyadi</string>
+    <string name="settings_number_row_summary">Harflar ustida doimiy raqamlar qatori</string>
+    <string name="settings_theme">Mavzu</string>
+    <string name="settings_theme_system">Tizimga mos</string>
+    <string name="settings_theme_light">Yorugʻ</string>
+    <string name="settings_theme_dark">Qorongʻu</string>
+
+    <!-- Alphabet info -->
+    <string name="alphabet_title">Yangi alifbo haqida</string>
+    <string name="alphabet_body">28 harf va tutuq belgisi. Klaviaturada <b>w</b> va <b>c</b> yoʻq: ular oʻrnida <b>ş</b> va <b>ç</b> turadi.</string>
+    <string name="alphabet_letters_title">Alifbo</string>
+    <string name="alphabet_mapping_title">Eski → yangi</string>
+    <string name="alphabet_mapping_row">%1$s → %2$s</string>
+
+    <!-- Layout variants -->
+    <string name="variants_title">Terilma</string>
+    <string name="variants_subtitle">Klaviatura tartibini tanlang. Tanlov darhol qoʻllanadi.</string>
+    <string name="variant_classic_uz">Klassik</string>
+    <string name="variant_classic_uz_desc">Gboard tartibi, W va C siz</string>
+    <string name="variant_alphabet_wc">Alifbo tartibi · W va C bilan</string>
+    <string name="variant_alphabet_wc_desc">Yangi harflar oʻz asosi yonida: O→Ö, S→Ş, G→Ğ, C→Ç</string>
+    <string name="variant_qwerty_wc">QWERTY · W va C bilan</string>
+    <string name="variant_qwerty_wc_desc">Odatiy QWERTY, yangi harflar chetida</string>
+    <string name="variant_alphabet_uz">Alifbo tartibi · faqat oʻzbek</string>
+    <string name="variant_alphabet_uz_desc">28 harf, yangi harflar oʻz asosi yonida</string>
+    <string name="variant_qwerty_uz">QWERTY · faqat oʻzbek</string>
+    <string name="variant_qwerty_uz_desc">28 harf, odatiy QWERTY, eng keng klavishalar (standart)</string>
+    <string name="variant_qwerty_en">Inglizcha (QWERTY)</string>
+    <string name="variant_qwerty_en_desc">Odatiy QWERTY va apostrof. S, C, G, O ni bosib tursangiz: Ş, Ç, Ğ, Ö</string>
+    <string name="variant_hint_wc">W va C klaviaturada bor</string>
+    <string name="variant_hint_no_wc">Ç ni uzoq bossangiz: C, V ni uzoq bossangiz: W</string>
+
+    <!-- New layout variants -->
+    <string name="variant_abc_uz">Sof alifbo · faqat oʻzbek</string>
+    <string name="variant_abc_uz_desc">28 harf, A dan Z gacha, eng oson oʻrganiladi</string>
+    <string name="variant_abc_wc">Sof alifbo · W va C bilan</string>
+    <string name="variant_abc_wc_desc">30 harf, A dan Z gacha, aralashmasdan</string>
+
+    <!-- Languages -->
+    <string name="languages_title">Tillar</string>
+    <string name="languages_subtitle">Yoqilgan tillar globus tugmasi bilan almashadi. Kamida bitta til yoqiq turishi kerak.</string>
+    <string name="language_uz_new">Oʻzbekcha (yangi alifbo)</string>
+    <string name="language_uz_cyrl">Ўзбекча (кирилл)</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_en">English</string>
+    <string name="language_kaa">Qaraqalpaqsha</string>
+    <string name="language_picker_title">Til tanlang</string>
+    <string name="language_other_keyboard">Boshqa klaviatura…</string>
+    <string name="language_move_up">Yuqoriga</string>
+    <string name="language_move_down">Pastga</string>
+    <string name="language_min_one">Kamida bitta til yoqiq qolishi kerak</string>
+
+    <!-- Keyboard height -->
+    <string name="height_title">Klaviatura balandligi</string>
+    <string name="height_compact">Past</string>
+    <string name="height_normal">Oʻrtacha</string>
+    <string name="height_tall">Baland</string>
+    <string name="height_xtall">Juda baland</string>
+
+    <!-- Background -->
+    <string name="bg_title">Fon</string>
+    <string name="bg_subtitle">Klaviatura ortiga rang yoki rasm qoʻying.</string>
+    <string name="bg_mode_theme">Mavzu</string>
+    <string name="bg_mode_color">Rang</string>
+    <string name="bg_mode_image">Rasm</string>
+    <string name="bg_pick_image">Rasm tanlash</string>
+    <string name="bg_reset">Tiklash</string>
+    <string name="bg_dim_label">Qoraytirish</string>
+    <string name="bg_opacity_label">Klavisha shaffofligi</string>
+    <string name="key_style_label">Klavisha uslubi</string>
+    <string name="key_style_light">Yorugʻ</string>
+    <string name="key_style_dark">Qorongʻu</string>
+    <string name="key_style_auto">Avtomatik</string>
+    <string name="bg_image_failed">Rasmni yuklab boʻlmadi</string>
+
+    <!-- Redesigned host screen -->
+    <string name="home_title">Yangi alifbo</string>
+    <string name="home_subtitle">Yangi oʻzbek alifbosi uchun klaviatura</string>
+    <string name="status_ready_title">Tayyor, klaviatura ishlatishga shay</string>
+    <string name="status_ready_body">Istalgan ilovada yozishni boshlang.</string>
+    <string name="status_setup_title">Uch qadamda tayyor boʻladi</string>
+    <string name="step_enable_title">Klaviaturani yoqing</string>
+    <string name="step_enable_body">Roʻyxatdan “Yangi alifbo” ni belgilang</string>
+    <string name="step_enable_action">Yoqish</string>
+    <string name="step_select_title">Klaviaturani tanlang</string>
+    <string name="step_select_body">Uni joriy klaviatura qilib qoʻying</string>
+    <string name="step_select_action">Tanlash</string>
+    <string name="step_try_title">Sinab koʻring</string>
+    <string name="step_try_body">Quyidagi maydonga bir nima yozing</string>
+    <string name="step_try_action">Sinash</string>
+    <string name="step_done">Bajarildi</string>
+    <!-- "placeholder · field type", debug builds only. -->
+    <string name="try_hint_typed" translatable="false">%1$s · %2$s</string>
+    <string name="try_hint">Shu yerda yozib koʻring</string>
+    <string name="try_clear">Tozalash</string>
+    <string name="try_field_type">Maydon turi</string>
+    <string name="try_type_text">Matn</string>
+    <string name="try_type_message">Xabar (Yuborish)</string>
+    <string name="try_type_search">Qidiruv</string>
+    <string name="try_type_url">Veb-manzil (URL)</string>
+    <string name="try_type_email">Email</string>
+    <string name="try_type_password">Parol</string>
+    <string name="try_type_number">Raqam</string>
+    <string name="try_type_decimal">Oʻnlik son</string>
+    <string name="try_type_phone">Telefon</string>
+
+    <string name="section_layout">Terilma</string>
+    <string name="section_languages">Tillar</string>
+    <string name="section_appearance">Koʻrinish</string>
+    <string name="section_more">Boshqa sozlamalar</string>
+    <string name="sheet_layout_title">Terilmani tanlang</string>
+    <string name="sheet_languages_title">Tillarni tanlang</string>
+    <string name="sheet_appearance_title">Koʻrinish</string>
+    <string name="summary_languages">%1$s</string>
+    <string name="summary_more">%1$d ta yana</string>
+    <string name="summary_letters">%1$d harf</string>
+    <string name="appearance_summary">%1$s · %2$s</string>
+    <string name="done">Tayyor</string>
+
+    <string name="bg_image_change">Oʻzgartirish</string>
+    <string name="bg_image_remove">Oʻchirish</string>
+    <string name="value_percent">%1$d%%</string>
+    <string name="labelled_value">%1$s · %2$s</string>
+
+    <!-- Clipboard -->
+    <string name="clipboard_title">Bufer</string>
+    <string name="clipboard_close">Yopish</string>
+    <string name="clipboard_empty">Bufer boʻsh. Biror matnni nusxalang</string>
+    <string name="clipboard_pin">Mahkamlash</string>
+    <string name="clipboard_unpin">Mahkamlashni bekor qilish</string>
+    <string name="clipboard_delete">Oʻchirish</string>
+    <string name="clipboard_clear">Buferni tozalash</string>
+    <string name="clipboard_cleared">Bufer tozalandi</string>
+    <string name="clipboard_settings_summary">Nusxalangan matnlar bir soatdan keyin oʻchadi. Mahkamlanganlari qoladi.</string>
+    <!-- Languages screen -->
+    <string name="language_search">Til qidirish</string>
+    <string name="language_section_enabled">Yoqilgan</string>
+    <string name="language_section_all">Barcha tillar</string>
+    <string name="language_none_found">Hech narsa topilmadi</string>
+    <string name="emoji_abc">ABC</string>
+    <string name="emoji_backspace">Orqaga</string>
+    <string name="emoji_cat_recents">Oxirgilar</string>
+    <string name="emoji_cat_faces">Yuzlar</string>
+    <string name="emoji_cat_people">Odamlar</string>
+    <string name="emoji_cat_animals">Hayvonlar</string>
+    <string name="emoji_cat_food">Ovqat</string>
+    <string name="emoji_cat_travel">Sayohat</string>
+    <string name="emoji_cat_activities">Faoliyat</string>
+    <string name="emoji_cat_objects">Buyumlar</string>
+    <string name="emoji_cat_symbols">Belgilar</string>
+    <string name="emoji_cat_flags">Bayroqlar</string>
+    <string name="emoji_recents_empty">Hozircha oxirgi emoji yoʻq</string>
+    <string name="emoji_search">Emoji qidirish</string>
+    <string name="emoji_search_close">Qidiruvni yopish</string>
+    <string name="emoji_search_empty">Topilmadi</string>
+    <string name="emoji_loading">Yuklanmoqda…</string>
+
+    <!-- About us -->
+    <string name="about_menu">Biz haqimizda va yordam</string>
+    <string name="about_menu_value">Yordam, ulashish, ijtimoiy tarmoqlar</string>
+    <string name="about_title">Biz haqimizda</string>
+    <string name="about_signature">Yangi alifbo by Kerakly Studio</string>
+    <string name="about_studio_version">Kerakly Studio · %1$s</string>
+    <string name="about_website">Veb-sayt</string>
+    <string name="about_other_apps">Boshqa dasturlarimiz</string>
+    <string name="about_support">Yordam</string>
+    <string name="about_report">Muammo haqida xabar berish</string>
+    <string name="about_channel">Telegram kanal</string>
+    <string name="about_instagram">Instagram</string>
+    <string name="about_share">Ilovani ulashish</string>
+    <string name="about_share_text">Oʻzbek tilidagi yangi alifbo uchun qulay klaviatura: Yangi alifbo. Yuklab oling:</string>
+    <string name="about_rate">Ilovani baholash</string>
+    <string name="about_changelog">Nima yangi</string>
+    <string name="about_privacy">Maxfiylik siyosati</string>
+    <string name="changelog_1">Endi gapiring, klaviatura oʻzi yozadi! 🎤</string>
+    <string name="changelog_2">Ovozli yozish (Beta): mikrofonni bosing va gapiring, matn darhol yangi alifboda paydo boʻladi. Tinish belgilari va bosh harflar ham oʻzi qoʻyiladi.</string>
+    <string name="changelog_3">Internetsiz ishlaydi: ovozingiz faqat telefoningizda qayta ishlanadi va hech qayerga yuborilmaydi.</string>
+    <string name="changelog_4">Oʻzbekcha (lotin va kirill) va inglizcha tushunadi. Sozlamalar → Yozish → Ovozli yozish boʻlimidan yoqing.</string>
+    <string name="changelog_5">Kichik xatoliklar tuzatildi.</string>
+    <string name="alphabet_more">Koʻproq koʻrsatish</string>
+    <string name="alphabet_less">Yashirish</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Yangiliklar</string>
+    <string name="notif_title">Bildirishnomalar</string>
+    <string name="notif_menu_value">Yangiliklar va muhim yangilanishlar</string>
+    <string name="notif_menu_unread">Yangi: %1$d</string>
+    <string name="notif_empty">Hozircha xabarlar yoʻq</string>
+    <string name="notif_important">Muhim</string>
+    <string name="notif_off_body">Bildirishnomalar oʻchiq. Yangiliklarni oʻtkazib yubormaslik uchun yoqing.</string>
+    <string name="notif_enable">Yoqish</string>
+    <string name="notif_prompt_title">Bildirishnomalarni yoqing</string>
+    <string name="notif_prompt_body">Yangiliklar va muhim yangilanishlar haqida xabar beramiz. Reklama yubormaymiz.</string>
+    <string name="notif_prompt_enable">Yoqish</string>
+    <string name="notif_prompt_later">Keyinroq</string>
+    <string name="debug_test_crash">Test crash (debug)</string>
+    <string name="debug_voice_test">Ovoz sinovi (debug)</string>
+    <string name="debug_test_push">Local test push (debug)</string>
+    <string name="debug_notif_source">Notifications source (debug)</string>
+    <string name="debug_source_sample">Sample</string>
+    <string name="debug_source_api">Real API</string>
+    <string name="debug_adaptive_title">Aqlli bosish (debug)</string>
+    <string name="debug_adaptive_switch">Aqlli bosish</string>
+    <string name="debug_adaptive_zones">Zonalarni koʻrsatish</string>
+    <string name="debug_adaptive_on">Yoniq</string>
+    <string name="debug_adaptive_off">Oʻchiq</string>
+    <string name="debug_adaptive_words">Oʻrganilgan soʻzlar</string>
+    <string name="debug_adaptive_letters">Harf bosishlar (bias yoniq)</string>
+    <string name="debug_adaptive_changed">Til oʻzgartirdi</string>
+    <string name="debug_adaptive_kept">Oʻzgartirmadi</string>
+    <string name="debug_adaptive_presses">Noaniq bosishlar</string>
+    <string name="debug_adaptive_backspace">1.5 s ichida backspace</string>
+    <string name="debug_adaptive_save">save(): oxirgi / eng katta</string>
+    <string name="debug_adaptive_reset">Sanoqlarni nolga tushirish</string>
+    <string name="debug_adaptive_clear">Oʻrganilgan soʻzlarni tozalash</string>
+    <string name="push_status_title">Push holati</string>
+    <string name="push_status_permission">Ruxsat</string>
+    <string name="push_status_fcm">FCM token</string>
+    <string name="push_status_topics">Topic obunasi</string>
+    <string name="push_granted">berilgan</string>
+    <string name="push_not_granted">berilmagan</string>
+    <string name="push_have">bor</string>
+    <string name="push_missing">yo&#8217;q</string>
+    <string name="push_done">bajarildi</string>
+    <string name="push_error">xato</string>
+    <string name="push_unknown">noma&#8217;lum</string>
+    <string name="subtype_hint_text">Tizim til almashtirgichida (navigatsiya paneli yoki Ctrl+Boʻsh joy) oʻzbek lotin va kirill tillari chiqishi uchun ikkalasini tizim sozlamasida yoqing.</string>
+    <string name="subtype_hint_button">Tizim til almashtirgichida koʻrsatish</string>
+    <string name="typing_title">Yozish</string>
+    <!-- Home screen group headers (shown in capitals). -->
+    <string name="settings_group_keyboard">Klaviatura</string>
+    <string name="settings_group_feel">Sezish</string>
+    <string name="settings_group_data">Maʼlumotlar</string>
+    <string name="typing_suggestions">Soʻz takliflari</string>
+    <string name="typing_autocorrect">Avtomatik almashtirish</string>
+    <string name="typing_autocorrect_needs_suggestions">Soʻz takliflarini yoqing</string>
+    <string name="typing_summary">Probel bosilganda sh, ch, oʻ, gʻ yangi harflarga almashadi. Darhol oʻchirish tugmasi bosilsa, asl soʻz qaytadi. Soʻzlaringiz faqat shu qurilmada saqlanadi.</string>
+    <string name="typing_clear_words">Oʻrganilgan soʻzlarni tozalash</string>
+    <string name="typing_words_cleared">Oʻrganilgan soʻzlar oʻchirildi</string>
+    <!-- Confirmation before the two "clear" rows of the Data group. -->
+    <string name="clear_words_confirm_title">Oʻrganilgan soʻzlar tozalansinmi?</string>
+    <string name="clear_words_confirm_body">Klaviatura yozganlaringizdan oʻrgangan soʻzlar va soʻz juftliklari oʻchiriladi. Takliflar yana noldan oʻrganiladi. Buni qaytarib boʻlmaydi.</string>
+    <string name="clear_clipboard_confirm_title">Bufer tozalansinmi?</string>
+    <string name="clear_clipboard_confirm_body">Nusxalangan matnlarning butun tarixi, mahkamlanganlari ham, oʻchiriladi. Buni qaytarib boʻlmaydi.</string>
+    <string name="clear_confirm_action">Tozalash</string>
+    <string name="clear_confirm_cancel">Bekor qilish</string>
+    <string name="about_lexicon_scowl" translatable="false">SCOWL (en_US)</string>
+    <string name="about_lexicon_scowl_by" translatable="false">Kevin Atkinson, SCOWL licence</string>
+    <string name="about_license_value" translatable="false">GPL-3.0-or-later</string>
+    <string name="about_tinyasr_by" translatable="false">GPL-3.0</string>
+    <string name="about_emoji_data_by" translatable="false">Unicode License v3</string>
+    <string name="about_opensource_value" translatable="false">GitHub</string>
+    <string name="about_opensource_title">Ochiq kod va litsenziyalar</string>
+    <string name="about_opensource">Ochiq kod</string>
+    <string name="about_license">Litsenziya</string>
+    <string name="about_emoji_data">Emoji maʼlumotlari (Unicode, CLDR)</string>
+    <string name="about_tinyasr">Ovozni tanish: tinyasr (Dmytro Karaush)</string>
+    <string name="about_lexicon_title">Lugʻat manbalari</string>
+    <string name="about_lexicon_news_by">Kuriyozov va boshq., CC BY 4.0</string>
+    <string name="about_lexicon_uzcrawl" translatable="false">UzCrawl</string>
+    <string name="about_lexicon_uzcrawl_by" translatable="false">Tahrirchi, Apache-2.0</string>
+    <string name="about_lexicon_news" translatable="false">Uzbek News Dataset</string>
+    <string name="about_lexicon_voice" translatable="false">Common Voice</string>
+    <string name="about_lexicon_voice_by" translatable="false">CC0</string>
+
+    <string name="typing_abbreviations">Qisqartmalar</string>
+    <string name="abbreviations_empty_title">Qisqartmalar yoʻq</string>
+    <string name="abbreviations_empty_body">Qisqa soʻz yozing — probel bosilganda u toʻliq matnga almashadi. Masalan: salam → Assalomu alaykum. Roʻyxatga hech narsa oldindan qoʻshilmaydi.</string>
+    <string name="abbreviations_hint">Oʻchirish uchun uzoq bosing</string>
+    <string name="abbreviations_add">Qoʻshish</string>
+    <string name="abbreviation_field_shortcut">Qisqartma</string>
+    <string name="abbreviation_field_phrase">Matn</string>
+    <string name="abbreviation_new_title">Yangi qisqartma</string>
+    <string name="abbreviation_edit_title">Qisqartmani tahrirlash</string>
+    <string name="abbreviation_save">Saqlash</string>
+    <string name="abbreviation_delete">Oʻchirish</string>
+    <string name="abbreviation_delete_title">Qisqartma oʻchirilsinmi?</string>
+    <string name="abbreviation_error_length">1–30 ta belgi boʻlsin</string>
+    <string name="abbreviation_error_characters">Faqat harflar va ʼ belgisi, probelsiz</string>
+    <string name="abbreviation_error_phrase">Matn boʻsh boʻlmasin, 500 belgigacha</string>
+    <string name="abbreviation_error_duplicate">Bunday qisqartma allaqachon bor</string>
+</resources>

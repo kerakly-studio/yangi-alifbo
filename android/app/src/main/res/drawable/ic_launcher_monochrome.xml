@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!--
+      Themed-icon silhouette: the system recolors this to a single tint, so
+      only the shape (not the fillColor below) matters. One even-odd path —
+      the plate with the "o" ring, its two dots and the three key slots cut
+      out as holes — keeps the glyph legible even in monochrome.
+    -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="
+            M27,26h54a10,10 0 0 1 10,10v30a10,10 0 0 1 -10,10H27a10,10 0 0 1 -10,-10V36a10,10 0 0 1 10,-10z
+            M44,46 A10,13 0 1,0 64,46 A10,13 0 1,0 44,46 Z
+            M43.8,30 A2.2,2.2 0 1,0 48.2,30 A2.2,2.2 0 1,0 43.8,30 Z
+            M59.8,30 A2.2,2.2 0 1,0 64.2,30 A2.2,2.2 0 1,0 59.8,30 Z
+            M22,63h19v7h-19z
+            M44.5,63h19v7h-19z
+            M67,63h19v7h-19z" />
+</vector>

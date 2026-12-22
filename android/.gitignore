@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+key.properties
+*.jks
+*.keystore
+
+# Voice typing: the native library built by (tools/voice/build_tinyasr_android.sh)
+app/src/main/jniLibs/

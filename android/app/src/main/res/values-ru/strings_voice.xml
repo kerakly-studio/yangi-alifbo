@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_row_on">Включено</string>
+    <string name="voice_row_off">Выключено</string>
+    <string name="voice_unsupported">Не поддерживается на этом устройстве</string>
+    <string name="voice_row_title">Голосовой ввод (Бета)</string>
+    <string name="voice_title">Голосовой ввод</string>
+    <string name="voice_switch_title">Включить голосовой ввод</string>
+    <string name="voice_privacy_note">Голос обрабатывается только на вашем телефоне и никуда не отправляется.</string>
+    <string name="voice_model_group">Модель</string>
+    <string name="voice_state_missing">Не загружена</string>
+    <string name="voice_state_downloading">Загрузка %1$d%%</string>
+    <string name="voice_state_waiting">Ожидание сети…</string>
+    <string name="voice_state_ready">Готова, %1$s</string>
+    <string name="voice_state_failed">Не удалось загрузить: %1$s</string>
+    <string name="voice_state_corrupt">Файл повреждён (SHA-256 не совпал). Попробуйте ещё раз.</string>
+    <string name="voice_size_mb">%1$d МБ</string>
+    <string name="voice_download">Загрузить</string>
+    <string name="voice_cancel">Отмена</string>
+    <string name="voice_delete">Удалить модель</string>
+    <string name="voice_delete_confirm_title">Удалить модель?</string>
+    <string name="voice_delete_confirm_body">Место освободится. Голосовой ввод не будет работать, пока вы не загрузите модель снова.</string>
+    <string name="voice_delete_confirm_yes">Удалить</string>
+    <string name="voice_dialog_cancel">Отмена</string>
+    <string name="voice_wifi_title">Нет Wi-Fi</string>
+    <string name="voice_wifi_body">Модель весит около %1$s. Загрузить по мобильному интернету?</string>
+    <string name="voice_wifi_continue">Загрузить</string>
+    <string name="voice_wifi_wait">Ждать Wi-Fi</string>
+    <string name="voice_mic_denied_title">Нужно разрешение на микрофон</string>
+    <string name="voice_mic_denied_body">Для голосового ввода нужен микрофон. Разрешите доступ в системных настройках.</string>
+    <string name="voice_mic_open_settings">Открыть настройки</string>
+    <string name="voice_needs_model">Чтобы включить, сначала загрузите модель.</string>
+    <string name="voice_credit">Распознавание речи: tinyasr (GPL-3.0)</string>
+</resources>

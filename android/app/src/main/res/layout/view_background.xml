@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/bg_subtitle"
+        android:textAppearance="@style/TextAppearance.App.Caption" />
+
+    <RadioGroup
+        android:id="@+id/bgModeGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/bgModeTheme"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/touch_target"
+            android:text="@string/bg_mode_theme" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/bgModeColor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/touch_target"
+            android:text="@string/bg_mode_color" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/bgModeImage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/touch_target"
+            android:text="@string/bg_mode_image" />
+    </RadioGroup>
+
+    <!-- Colour: the swatches, with the chosen one ringed. -->
+    <LinearLayout
+        android:id="@+id/colorSwatches"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal" />
+
+    <!-- Photo: either an invitation to pick one, or the one in use. -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/pickImageButton"
+        style="@style/Widget.App.Button.Tonal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/bg_pick_image" />
+
+    <LinearLayout
+        android:id="@+id/imageRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imageThumb"
+            android:layout_width="84dp"
+            android:layout_height="60dp"
+            android:contentDescription="@string/bg_mode_image"
+            android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.App.Thumb" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/changeImageButton"
+            style="@style/Widget.App.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/bg_image_change" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/removeImageButton"
+            style="@style/Widget.App.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bg_image_remove" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/dimLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textAppearance="@style/TextAppearance.App.SectionTitle" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/dimSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stepSize="5"
+        android:valueFrom="0"
+        android:valueTo="80" />
+
+    <TextView
+        android:id="@+id/opacityLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.App.SectionTitle" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/opacitySlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stepSize="5"
+        android:valueFrom="40"
+        android:valueTo="100" />
+
+    <TextView
+        android:id="@+id/keyStyleLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textAppearance="@style/TextAppearance.App.SectionTitle" />
+
+    <RadioGroup
+        android:id="@+id/keyStyleGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/keyStyleAuto"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/touch_target"
+            android:text="@string/key_style_auto" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/keyStyleLight"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/touch_target"
+            android:text="@string/key_style_light" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/keyStyleDark"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/touch_target"
+            android:text="@string/key_style_dark" />
+    </RadioGroup>
+
+    <uz.yangialifbo.keyboard.ui.LayoutPreviewView
+        android:id="@+id/backgroundPreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/resetBackgroundButton"
+        style="@style/Widget.App.Button.Text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/bg_reset" />
+</LinearLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Row height presets behind `keyboard_height` (LAYOUT_SPEC.md section 4). -->
+    <dimen name="kb_row_height_compact">48dp</dimen>
+    <dimen name="kb_row_height_normal">56dp</dimen>
+    <dimen name="kb_row_height_tall">62dp</dimen>
+    <dimen name="kb_row_height_xtall">68dp</dimen>
+
+    <!-- Gaps between keys, as on the iPhone keyboard and Gboard: narrow between the
+         keys of a row, wide between rows, so a key is a bit taller than it is wide
+         instead of a tall bar. The row height (touch area) stays the same. -->
+    <dimen name="kb_key_gap">6dp</dimen>
+    <dimen name="kb_row_gap">12dp</dimen>
+    <dimen name="kb_key_radius">8dp</dimen>
+    <dimen name="kb_vertical_padding">6dp</dimen>
+    <!-- Keeps the edge keys off a curved screen's bevel; their touch area still
+         reaches the very edge (see KeyHitTester). -->
+    <dimen name="kb_side_padding">6dp</dimen>
+    <!-- A display cutout is a real obstruction and is avoided in full. The system
+         gesture strip is ~30dp per side and would shrink the keys badly, so only a
+         nudge of it is honoured, and the whole edge inset is capped. -->
+    <dimen name="kb_gesture_nudge">4dp</dimen>
+    <dimen name="kb_max_edge_inset">24dp</dimen>
+    <dimen name="kb_label_size">22sp</dimen>
+    <dimen name="kb_functional_label_size">15sp</dimen>
+    <dimen name="kb_hint_size">10sp</dimen>
+    <dimen name="kb_icon_size">22dp</dimen>
+
+    <!-- Widest cell of a long-press palette: wider than any phone key, so phones are not affected. -->
+    <dimen name="kb_popup_cell_max">120dp</dimen>
+
+    <!-- Finger travel that moves the caret by one character / deletes one word. -->
+    <dimen name="kb_cursor_step">14dp</dimen>
+    <dimen name="kb_word_delete_step">36dp</dimen>
+
+    <!-- Miniature keyboard previews in the host app. -->
+    <dimen name="preview_row_height">22dp</dimen>
+    <dimen name="preview_key_gap">1.5dp</dimen>
+    <dimen name="preview_key_radius">3dp</dimen>
+    <dimen name="preview_vertical_padding">2dp</dimen>
+
+    <!-- Host app. -->
+    <dimen name="screen_margin">20dp</dimen>
+    <dimen name="section_gap">16dp</dimen>
+    <dimen name="card_radius">24dp</dimen>
+    <dimen name="card_gap">12dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="button_radius">16dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="step_badge">32dp</dimen>
+
+    <!-- Home settings groups. The text inset is card_padding + icon (24dp) + settings_icon_gap. -->
+    <dimen name="settings_row_height">56dp</dimen>
+    <dimen name="settings_icon_gap">16dp</dimen>
+    <dimen name="settings_text_inset">60dp</dimen>
+    <dimen name="settings_group_gap">20dp</dimen>
+
+    <!-- About screen. -->
+    <dimen name="about_row_height">56dp</dimen>
+    <dimen name="about_icon_gap">16dp</dimen>
+    <dimen name="about_app_icon">72dp</dimen>
+
+    <dimen name="notification_stroke">1dp</dimen>
+    <dimen name="notification_stroke_important">2dp</dimen>
+    <dimen name="notification_stroke_highlight">3dp</dimen>
+</resources>

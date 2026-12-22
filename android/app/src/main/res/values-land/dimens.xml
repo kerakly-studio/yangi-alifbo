@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Landscape leaves less vertical room, so every preset shrinks. -->
+    <dimen name="kb_row_height_compact">38dp</dimen>
+    <dimen name="kb_row_height_normal">44dp</dimen>
+    <dimen name="kb_row_height_tall">48dp</dimen>
+    <dimen name="kb_row_height_xtall">52dp</dimen>
+    <dimen name="kb_label_size">20sp</dimen>
+    <dimen name="kb_icon_size">20dp</dimen>
+    <dimen name="kb_side_padding">12dp</dimen>
+    <dimen name="kb_key_gap">8dp</dimen>
+    <dimen name="kb_row_gap">8dp</dimen>
+</resources>

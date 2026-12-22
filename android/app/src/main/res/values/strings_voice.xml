@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Voice dictation (beta) settings screen. Default (Uzbek) strings. -->
+<resources>
+    <string name="voice_row_on">Yoqilgan</string>
+    <string name="voice_row_off">Oʻchiq</string>
+    <string name="voice_unsupported">Bu qurilmada qoʻllab-quvvatlanmaydi</string>
+    <string name="voice_row_title">Ovozli yozish (Beta)</string>
+    <string name="voice_title">Ovozli yozish</string>
+    <string name="voice_switch_title">Ovozli yozishni yoqish</string>
+    <string name="voice_privacy_note">Ovoz faqat telefoningizda qayta ishlanadi, hech qayerga yuborilmaydi.</string>
+    <string name="voice_model_group">Model</string>
+    <string name="voice_state_missing">Yuklanmagan</string>
+    <string name="voice_state_downloading">Yuklanmoqda %1$d%%</string>
+    <string name="voice_state_waiting">Tarmoq kutilmoqda…</string>
+    <string name="voice_state_ready">Tayyor, %1$s</string>
+    <string name="voice_state_failed">Yuklab boʻlmadi: %1$s</string>
+    <string name="voice_state_corrupt">Fayl buzilgan (SHA-256 mos kelmadi). Qayta urinib koʻring.</string>
+    <string name="voice_size_mb">%1$d MB</string>
+    <string name="voice_download">Yuklab olish</string>
+    <string name="voice_cancel">Bekor qilish</string>
+    <string name="voice_delete">Modelni oʻchirish</string>
+    <string name="voice_delete_confirm_title">Model oʻchirilsinmi?</string>
+    <string name="voice_delete_confirm_body">Joy boʻshaydi, ovozli yozish modelni qayta yuklamaguncha ishlamaydi.</string>
+    <string name="voice_delete_confirm_yes">Oʻchirish</string>
+    <string name="voice_dialog_cancel">Bekor qilish</string>
+    <string name="voice_wifi_title">Wi-Fi ulanmagan</string>
+    <string name="voice_wifi_body">Model taxminan %1$s. Mobil internet orqali yuklansinmi?</string>
+    <string name="voice_wifi_continue">Yuklash</string>
+    <string name="voice_wifi_wait">Wi-Fi kutish</string>
+    <string name="voice_mic_denied_title">Mikrofon ruxsati kerak</string>
+    <string name="voice_mic_denied_body">Ovozli yozish uchun mikrofondan foydalanish kerak. Ruxsatni tizim sozlamalarida yoqing.</string>
+    <string name="voice_mic_open_settings">Sozlamalarga oʻtish</string>
+    <string name="voice_needs_model">Yoqish uchun avval modelni yuklab oling.</string>
+    <string name="voice_credit">Ovozni tanish: tinyasr (GPL-3.0)</string>
+</resources>
