@@ -1,0 +1,65 @@
+/* Yangi alifbo — расширение клавиатуры */
+
+"key.shift" = "Заглавные";
+"key.backspace" = "Удалить";
+"key.globe" = "Сменить клавиатуру";
+"key.language" = "Сменить язык";
+"key.space" = "Пробел";
+"key.return" = "Новая строка";
+
+"key.return.go" = "Перейти";
+"key.return.search" = "Поиск";
+"key.return.join" = "Подключиться";
+"key.return.next" = "Далее";
+"key.return.route" = "Маршрут";
+"key.return.send" = "Отправить";
+"key.return.done" = "Готово";
+"key.return.call" = "Вызов";
+"key.return.continue" = "Продолжить";
+
+/* Языки (spec §5a) */
+"language.uz_new" = "Узбекский (новый алфавит)";
+"language.uz_cyrl" = "Ўзбекча (кирилл)";
+"language.ru" = "Русский";
+"language.en" = "English";
+"language.kaa" = "Каракалпакский";
+"language.other_keyboard" = "Другая клавиатура…";
+
+/* Буфер (v1.3) */
+"key.clipboard" = "Буфер";
+"key.emoji" = "Эмодзи";
+"clipboard.title" = "Буфер обмена";
+"clipboard.close" = "Закрыть";
+"clipboard.clear" = "Очистить";
+"clipboard.empty" = "Буфер пуст. Скопируйте текст, он появится здесь.";
+"clipboard.no.access" = "Для буфера клавиатуре нужен «Полный доступ». Настройки → Основные → Клавиатура → Клавиатуры → Yangi alifbo.";
+
+/* Emoji panel */
+"emoji.abc" = "ABC";
+"emoji.backspace" = "Стереть";
+"emoji.cat.recents" = "Недавние";
+"emoji.cat.faces" = "Смайлы";
+"emoji.cat.people" = "Люди";
+"emoji.cat.animals" = "Животные";
+"emoji.cat.food" = "Еда";
+"emoji.cat.travel" = "Путешествия";
+"emoji.cat.activities" = "Активности";
+"emoji.cat.objects" = "Предметы";
+"emoji.cat.symbols" = "Символы";
+"emoji.cat.flags" = "Флаги";
+"emoji.recents.empty" = "пока нет";
+"key.tab" = "Tab";
+"key.hideKeyboard" = "Скрыть клавиатуру";
+
+/* Emoji search */
+"emoji.search" = "Поиск эмодзи";
+"emoji.search.close" = "Закрыть поиск";
+"emoji.search.empty" = "Ничего не найдено";
+"emoji.search.loading" = "Загрузка…";
+
+/* Voice typing: the explanation before the app is opened */
+"voice.intro.title" = "Голосовой ввод работает через приложение";
+"voice.intro.note" = "iPhone не даёт клавиатурам доступ к микрофону. Приложение откроется один раз, затем %d мин можно диктовать, не переходя в него.";
+"voice.intro.start" = "Начать";
+"voice.intro.skip" = "Больше не показывать";
+"voice.intro.close" = "Закрыть";

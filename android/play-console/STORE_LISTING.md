@@ -67,7 +67,11 @@ klaviaturasi. w va c harflari o'rniga ş, ç, ö, ğ to'g'ridan-to'g'ri klaviatu
 • Fon rasmi yoki rang — klaviaturangizni shaxsiylashtiring
 • Klaviatura balandligi sozlanadi
 • Tutuq va qo'shtirnoq uzoq bosilganda to'g'ri tirnoq belgilari
-• To'liq offline — internetga ulanmaydi, hech qanday ma'lumot yig'ilmaydi
+• Ovozli yozish (Beta): o'zbekcha (lotin va kirill) va inglizcha, qurilmaning o'zida
+• Yozgan matningiz va ovozingiz hech qayerga yuborilmaydi. Internet faqat ovoz
+  modelini bir marta yuklab olish, bildirishnomalar va ilova ichidagi
+  yangiliklar ro'yxati uchun kerak; ilovada nosozlik (crash) hisobotlari
+  yuboriladi (Firebase Crashlytics)
 
 O'rnatish juda oson: ilovani oching, 3 ta qadamni bosing — tayyor.
 
@@ -86,7 +90,10 @@ right on the keys — no more typing "sh", "ch", "o'", "g'" by hand.
 • Background photo or color — make the keyboard yours
 • Adjustable keyboard height
 • Apostrophe and quote keys offer every quote-mark variant on long-press
-• Fully offline — no network access, nothing is collected
+• Voice typing (Beta): Uzbek (Latin and Cyrillic) and English, on your device
+• What you type and say is not sent anywhere. The internet is used only to
+  download the voice model once, for notifications and for the list of news
+  inside the app; the app sends crash reports (Firebase Crashlytics)
 
 Setup takes three taps: open the app, follow the three steps, done.
 
@@ -107,7 +114,11 @@ Setup takes three taps: open the app, follow the three steps, done.
 • Регулируемая высота клавиатуры
 • Клавиши апострофа и кавычек предлагают все варианты кавычек при
   долгом нажатии
-• Полностью офлайн — доступа в интернет нет, данные не собираются
+• Голосовой ввод (Бета): узбекский (латиница и кириллица) и английский, на
+  самом устройстве
+• Набранный текст и ваш голос никуда не отправляются. Интернет нужен только для
+  однократной загрузки голосовой модели, для уведомлений и для списка новостей
+  в приложении; приложение отправляет отчёты о сбоях (Firebase Crashlytics)
 
 Настройка — три шага: откройте приложение, выполните их — готово.
 
@@ -121,19 +132,20 @@ deb javob berish kifoya (klaviatura o'z matn generatsiyasi yoki ijtimoiy
 funksiyaga ega emas).
 
 ## Maxfiylik siyosati URL
-https://claude.ai/artifact/26Exf8HVmbFpnB5dAPWTWR
+https://kerakly.uz/yangi-alifbo/privacy
 
-## Data Safety (Ma'lumotlar xavfsizligi) formasi — javoblar
-Manifestda hech qanday ruxsat (`uses-permission`) yo'q, shu jumladan
-INTERNET — ilova tarmoqqa umuman ulana olmaydi.
+## Data Safety (Ma'lumotlar xavfsizligi) formasi: javoblar
+Play'da hozir e'lon qilingan javoblar. 1.2.0 (ovozli yozish) ularni o'zgartirmaydi: ovoz faqat
+qurilmada qayta ishlanadi, shuning uchun Play qoidasida "yig'ilgan" hisoblanmaydi.
 
 | Savol | Javob |
 | --- | --- |
-| Ilova ma'lumot yig'adimi? | **Yo'q** |
-| Ma'lumot uchinchi tomonlarga uzatiladimi? | **Yo'q** (tarmoq ruxsati yo'q) |
-| Ma'lumot shifrlangan holda uzatiladimi? | N/A — uzatilmaydi |
-| Foydalanuvchi ma'lumotni o'chira oladimi? | **Ha** — sozlamalarda "Buferni o'chirish" |
-| Qaysi turdagi ma'lumot qurilmada saqlanadi? | Matn (bufer tarixi, faqat lokal), rasm (fon, faqat lokal) |
+| Ilova ma'lumot yig'adimi? | **Ha**: nosozlik (crash) jurnallari va qurilma identifikatorlari (Firebase) |
+| Ma'lumot uchinchi tomonlarga ulashiladimi? | **Yo'q** |
+| Yozilgan matn yoki ovoz yuboriladimi? | **Yo'q** |
+| Ma'lumot shifrlangan holda uzatiladimi? | **Ha** |
+| Internet nima uchun | Ovoz modelini bir marta yuklash, bildirishnomalar, yangiliklar ro'yxati, crash hisobotlari |
+| Ruxsatlar | INTERNET, POST_NOTIFICATIONS, RECORD_AUDIO (faqat ovozli yozish uchun) |
 
 ## Skrinshotlar — tayyor, `play-console/screenshots/`
 - `01_status.png` — asosiy ekran, holat kartasi

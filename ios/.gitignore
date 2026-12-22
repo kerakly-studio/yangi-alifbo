@@ -1,0 +1,11 @@
+# XcodeGen generates the project — project.yml is the source of truth.
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
+
+# Machine-local build settings (see Local.xcconfig.example).
+Local.xcconfig
+Frameworks/

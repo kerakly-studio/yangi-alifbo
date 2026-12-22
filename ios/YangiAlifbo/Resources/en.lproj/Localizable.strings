@@ -1,0 +1,234 @@
+/* Yangi alifbo — host app */
+
+"app.title" = "Yangi alifbo";
+"app.description" = "28 letters plus the tutuq sign. There is no w or c: ş and ç replace them, ö replaces oʻ and ğ replaces gʻ.";
+
+"enable.step.1" = "Tap “Open Settings” below.";
+"enable.step.2" = "Go to Keyboards.";
+"enable.step.3" = "Turn on “Yangi alifbo”.";
+"enable.step.4" = "Turn on “Allow Full Access”.";
+"enable.step.4.note" = "Then tap the field below and switch to “Yangi alifbo” with 🌐.";
+"enable.button" = "Open Settings";
+
+"try.placeholder" = "Type here";
+"try.clear" = "Clear";
+
+"settings.haptics" = "Haptic feedback";
+"settings.sound" = "Key click";
+"settings.double.space" = "Double space types a period";
+"settings.theme" = "Theme";
+
+"theme.system" = "System";
+"theme.light" = "Light";
+"theme.dark" = "Dark";
+
+"alphabet.title" = "New alphabet";
+"alphabet.legacy.title" = "OLD → NEW";
+
+"warning.app.group" = "App Group not found: settings will not reach the keyboard. Add the App Groups capability in Xcode.";
+
+/* Layout picker (spec §2) */
+"layout.footer" = "The chosen layout is applied to the keyboard right away. On layouts without W and C, long-pressing Ç gives C and V gives W (for www. and e-mail).";
+
+"layout.classic_uz.title" = "Classic";
+"layout.classic_uz.subtitle" = "Gboard order, no W or C. w→ş, c→ç, oʻ→ö, gʻ→ğ.";
+"layout.alphabet_wc.title" = "Alphabetical · with W and C";
+"layout.alphabet_wc.subtitle" = "New letters sit next to their base: O→Ö, S→Ş, G→Ğ, C→Ç.";
+"layout.qwerty_wc.title" = "QWERTY · with W and C";
+"layout.qwerty_wc.subtitle" = "Plain QWERTY with Ş and Ç in the bottom row.";
+"layout.alphabet_uz.title" = "Alphabetical · Uzbek alphabet only";
+"layout.alphabet_uz.subtitle" = "28 letters, no W or C. New letters sit next to their base.";
+"layout.qwerty_uz.title" = "QWERTY · Uzbek alphabet only (default)";
+"layout.qwerty_uz.subtitle" = "28 letters, no W or C. Ş in the top row, Ö in the bottom row.";
+
+/* New layouts (spec §2) */
+"layout.abc_uz.title" = "Plain alphabetical";
+"layout.abc_uz.subtitle" = "28 letters straight from A to Z, the easiest to learn.";
+"layout.abc_wc.title" = "Plain alphabetical · with W and C";
+"layout.abc_wc.subtitle" = "30 letters in alphabetical order, W and C included.";
+"layout.qwerty_en.title" = "English (QWERTY)";
+"layout.qwerty_en.subtitle" = "Plain QWERTY with an apostrophe. Hold S, C, G, O for Ş, Ç, Ğ, Ö";
+
+/* Keyboard height (spec §4) */
+
+/* Languages (spec §5a) */
+"languages.footer" = "The globe key cycles through the enabled languages only; hold it for the language list. At least one language has to stay on.";
+"languages.order" = "Order:";
+"language.uz_new" = "Uzbek (new alphabet)";
+"language.uz_cyrl" = "Uzbek (Cyrillic)";
+"language.ru" = "Russian";
+"language.en" = "English";
+"language.kaa" = "Karakalpak";
+
+/* Background (spec §5b) */
+
+/* Status card and menu (v1.3) */
+"status.ready.title" = "The keyboard is ready";
+"status.ready.subtitle" = "While typing, tap 🌐 and pick \"Yangi alifbo\".";
+"status.waiting.title" = "Enable the keyboard";
+"status.waiting.subtitle" = "Four steps, less than a minute.";
+"status.access.title" = "Keyboard added";
+"status.access.subtitle" = "Turn on Full Access so the settings work.";
+"status.show.steps" = "Show the steps";
+"menu.layout" = "Layout";
+"menu.languages" = "Languages";
+"appearance.height" = "Keyboard height";
+"clipboard.title" = "Clipboard";
+"clipboard.settings.clear" = "Clear the clipboard";
+"clipboard.settings.cleared" = "The clipboard was cleared.";
+"clipboard.settings.note" = "Copied texts are available from the clipboard key on the keyboard. Unpinned entries disappear after an hour, at most 20 are kept, and nothing from a password field is stored. The clipboard needs Full Access for the keyboard.";
+
+/* About us */
+"about.menu" = "About us & support";
+"about.title" = "About us";
+"about.signature" = "Yangi alifbo by Kerakly Studio";
+"about.website" = "Website";
+"about.other.apps" = "Our other apps";
+"about.support" = "Support";
+"about.report" = "Report a problem";
+"about.channel" = "Telegram channel";
+"about.instagram" = "Instagram";
+"about.share" = "Share the app";
+"about.share.text" = "A handy keyboard for the new Uzbek alphabet: Yangi alifbo. Get it here:";
+"about.rate" = "Rate the app";
+"about.changelog" = "What's new";
+"about.privacy" = "Privacy policy";
+"changelog.1" = "Now just speak, and the keyboard types for you!";
+"changelog.2" = "Voice typing (Beta): tap the microphone on the keyboard and speak, and the text appears right away in the new alphabet. Punctuation and capital letters are added for you.";
+"changelog.3" = "The first time, the app opens once. After that you dictate for 5 minutes without switching to it. You choose the time: 1, 5 or 15 minutes.";
+"changelog.4" = "Works offline: your voice is processed only on your phone and is not sent anywhere. The model is downloaded once.";
+"changelog.5" = "Understands Uzbek (Latin and Cyrillic) and English. Turn it on in the app under Typing → Voice typing.";
+"changelog.6" = "Small bugs fixed.";
+
+"alphabet.more" = "Show more";
+"alphabet.less" = "Show less";
+
+/* Notifications */
+"notif.title" = "Notifications";
+"notif.menu.value" = "News and important updates";
+"notif.menu.unread" = "New: %d";
+"notif.empty" = "No messages yet";
+"notif.important" = "Important";
+"notif.off.body" = "Notifications are off. Turn them on so you do not miss the news.";
+"notif.enable" = "Turn on";
+"notif.prompt.title" = "Turn on notifications";
+"notif.prompt.body" = "We will tell you about news and important updates. No ads.";
+"notif.prompt.enable" = "Turn on";
+"notif.prompt.later" = "Later";
+"debug.test.crash" = "Test crash (debug)";
+
+/* Push status block (About) */
+"push.status.title" = "Push status";
+"push.status.permission" = "Permission";
+"push.status.apns" = "APNs registration";
+"push.status.fcm" = "FCM token";
+"push.status.topics" = "Topic subscription";
+"push.yes.granted" = "granted";
+"push.no.granted" = "not granted";
+"push.yes" = "yes";
+"push.error" = "error";
+"push.have" = "present";
+"push.missing" = "missing";
+"push.done" = "done";
+"push.unknown" = "unknown";
+
+/* Yozish: takliflar va avto almashtirish */
+"typing.title" = "Typing";
+"typing.suggestions" = "Word suggestions";
+"typing.autocorrect" = "Auto-replace";
+"typing.autocorrect.hint" = "Turn on word suggestions";
+"typing.summary" = "sh, ch, o' and g' become the new letters as you type. Backspace takes back the last key, and the left suggestion keeps the word as typed. Your words are stored only on this device.";
+"typing.clear" = "Clear learned words";
+"typing.cleared" = "Learned words cleared";
+"sources.title" = "Dictionary sources";
+"sources.uzcrawl" = "Tahrirchi, Apache-2.0";
+"sources.news" = "Kuriyozov et al., CC BY 4.0";
+"sources.commonvoice" = "Mozilla, CC0";
+
+/* Settings groups, clear confirmations */
+"try.type.text" = "Text";
+"group.keyboard" = "Keyboard";
+"group.feel" = "Feel";
+"group.data" = "Data";
+"alphabet.menu" = "About the new alphabet";
+"clear.words.title" = "Clear learned words?";
+"clear.words.body" = "The words and word pairs the keyboard has learned from your typing will be deleted. Suggestions will start learning from scratch. This cannot be undone.";
+"clear.clipboard.title" = "Clear the clipboard?";
+"clear.clipboard.body" = "The whole history of copied text will be deleted, pinned items included. This cannot be undone.";
+"clear.confirm.action" = "Clear";
+"clear.confirm.cancel" = "Cancel";
+
+/* Qisqartmalar (replacer) */
+"typing.abbreviations" = "Shortcuts";
+"abbr.empty.title" = "No shortcuts yet";
+"abbr.empty.body" = "Type a short word and it turns into the full text when you press space. For example: salam → Assalomu alaykum. Nothing is added to the list for you.";
+"abbr.hint" = "Swipe or long-press to delete";
+"abbr.add" = "Add";
+"abbr.field.shortcut" = "Shortcut";
+"abbr.field.phrase" = "Text";
+"abbr.new.title" = "New shortcut";
+"abbr.edit.title" = "Edit shortcut";
+"abbr.save" = "Save";
+"abbr.delete" = "Delete";
+"abbr.delete.title" = "Delete this shortcut?";
+"abbr.cancel" = "Cancel";
+"abbr.error.length" = "1 to 30 characters";
+"abbr.error.characters" = "Letters and the ʼ sign only, no spaces";
+"abbr.error.phrase" = "Text must not be empty, up to 500 characters";
+"abbr.error.duplicate" = "This shortcut already exists";
+"abbr.system.title" = "From iPhone settings";
+"abbr.system.footer" = "Edited in Settings > General > Keyboard > Text Replacement.";
+"abbr.system.empty" = "No iPhone text replacements.";
+"abbr.system.needs_full_access" = "Give the keyboard Full Access to show your iPhone text replacements here. They are edited in Settings > General > Keyboard > Text Replacement.";
+
+/* Voice typing (Beta) */
+"voice.row.title" = "Voice typing (Beta)";
+"voice.row.ready" = "Ready";
+"voice.row.off" = "Model not downloaded";
+"voice.title" = "Voice typing (Beta)";
+"voice.model.title" = "Voice model";
+"voice.model.footer" = "Your voice never leaves the device: recognition runs on this phone. The model downloads once (about 36 MB). The keyboard shows the microphone key only while Full Access is on.";
+"voice.state.missing" = "Model not downloaded";
+"voice.state.downloading" = "Downloading…";
+"voice.state.unpacking" = "Preparing…";
+"voice.state.ready" = "Model ready";
+"voice.state.failed" = "Download failed";
+"voice.download" = "Download (36 MB)";
+"voice.retry" = "Try again";
+"voice.delete" = "Delete the model";
+"voice.cancel" = "Cancel";
+"voice.download.confirm.title" = "Download the model?";
+"voice.download.confirm.message" = "About 36 MB. Wi-Fi is recommended.";
+"voice.download.confirm.action" = "Download";
+"voice.error.network" = "Connect to the internet and try again.";
+"voice.error.checksum" = "The downloaded file is wrong, try again.";
+"voice.language" = "Language";
+"voice.start" = "Start speaking";
+"voice.stop" = "Stop";
+"voice.copy" = "Copy";
+"voice.copied" = "Copied";
+"voice.status.idle" = "Tap the microphone and speak";
+"voice.status.permission" = "Allow the microphone";
+"voice.status.denied" = "Microphone access is off";
+"voice.status.loading" = "Getting ready…";
+"voice.status.listening" = "Listening… (it ends when you stop talking)";
+"voice.status.finishing" = "Finishing…";
+"voice.status.nothing" = "Nothing was heard. Try again";
+"voice.status.failed" = "Speech recognition failed";
+"voice.permission.open" = "Open Settings";
+"voice.credit.title" = "Speech recognition: tinyasr";
+"voice.credit.value" = "Dmytro Karaush, GPL-3.0";
+"voice.close" = "Close";
+"voice.session.footer" = "The keyboard’s microphone opens the app once, then dictates right where you type. While a session is open the microphone is on (the orange dot), but nothing is listened to or kept until you tap the keyboard’s microphone.";
+"voice.session.on" = "Session open";
+"voice.session.off" = "The microphone is off. Tap to turn it on";
+"voice.session.timeout" = "Turn off after";
+"voice.session.minutes" = "%d min";
+"voice.session.end" = "Turn the microphone off";
+"voice.session.ready" = "Microphone ready. Go back to the keyboard and tap {mic}";
+"voice.mic.spoken" = "the microphone key";
+"voice.session.listening" = "Listening...";
+"voice.session.remaining" = "Turns off in %@";
+"voice.session.begin" = "Turn the microphone on";
+"voice.ready.title" = "Ready! Go back";
+"voice.ready.hint" = "Tap “◀ app name” at the top left";

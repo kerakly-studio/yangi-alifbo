@@ -1,0 +1,234 @@
+/* Yangi alifbo — host ilova */
+
+"app.title" = "Yangi alifbo";
+"app.description" = "28 harf + tutuq belgisi. Klaviaturada w va c yoʻq: ularning oʻrnida ş va ç, oʻ oʻrnida ö, gʻ oʻrnida ğ.";
+
+"enable.step.1" = "Pastdagi «Sozlamalarni ochish» tugmasini bosing.";
+"enable.step.2" = "«Klaviaturalar» (Keyboards) boʻlimiga kiring.";
+"enable.step.3" = "«Yangi alifbo» ni yoqing.";
+"enable.step.4" = "«Toʻliq ruxsat» (Allow Full Access) ni yoqing.";
+"enable.step.4.note" = "Yoqqaningizdan keyin pastdagi maydonga bosib, 🌐 bilan «Yangi alifbo»ga oʻting.";
+"enable.button" = "Sozlamalarni ochish";
+
+"try.placeholder" = "Shu yerda yozib koʻring";
+"try.clear" = "Tozalash";
+
+"settings.haptics" = "Tebranish";
+"settings.sound" = "Klavisha ovozi";
+"settings.double.space" = "Ikki marta probel: nuqta";
+"settings.theme" = "Mavzu";
+
+"theme.system" = "Tizim";
+"theme.light" = "Yorugʻ";
+"theme.dark" = "Qorongʻi";
+
+"alphabet.title" = "Yangi alifbo";
+"alphabet.legacy.title" = "ESKI → YANGI";
+
+"warning.app.group" = "App Group topilmadi: sozlamalar klaviaturaga yetib bormaydi. Xcodeʼda App Groups imkoniyatini qoʻshing.";
+
+/* Terilma tanlash (spec §2) */
+"layout.footer" = "Tanlangan terilma klaviaturada darhol qoʻllanadi. W va C siz terilmalarda Ç ni uzoq bosib C, V ni uzoq bosib W yoziladi (www. va email uchun).";
+
+"layout.classic_uz.title" = "Klassik";
+"layout.classic_uz.subtitle" = "Gboard tartibi, W va C siz. w→ş, c→ç, oʻ→ö, gʻ→ğ.";
+"layout.alphabet_wc.title" = "Alifbo tartibi · W va C bilan";
+"layout.alphabet_wc.subtitle" = "Yangi harflar oʻz asosi yonida: O→Ö, S→Ş, G→Ğ, C→Ç.";
+"layout.qwerty_wc.title" = "QWERTY · W va C bilan";
+"layout.qwerty_wc.subtitle" = "Odatiy QWERTY, Ş va Ç pastki qatorda.";
+"layout.alphabet_uz.title" = "Alifbo tartibi · faqat oʻzbek alifbosi";
+"layout.alphabet_uz.subtitle" = "28 harf, W va C siz. Yangi harflar oʻz asosi yonida.";
+"layout.qwerty_uz.title" = "QWERTY · faqat oʻzbek alifbosi (standart)";
+"layout.qwerty_uz.subtitle" = "28 harf, W va C siz. Ş yuqori qatorda, Ö pastki qatorda.";
+
+/* Yangi terilmalar (spec §2) */
+"layout.abc_uz.title" = "Sof alifbo tartibi";
+"layout.abc_uz.subtitle" = "28 harf, A dan Z gacha ketma-ket, eng oson oʻrganiladigan variant.";
+"layout.abc_wc.title" = "Sof alifbo tartibi · W va C bilan";
+"layout.abc_wc.subtitle" = "30 harf, alifbo tartibida, W va C ham bor.";
+"layout.qwerty_en.title" = "Inglizcha (QWERTY)";
+"layout.qwerty_en.subtitle" = "Odatiy QWERTY va apostrof. S, C, G, O ni bosib tursangiz: Ş, Ç, Ğ, Ö";
+
+/* Klaviatura balandligi (spec §4) */
+
+/* Tillar (spec §5a) */
+"languages.footer" = "Globus tugmasi faqat yoqilgan tillar orasida aylanadi; uzoq bosilganda til roʻyxati chiqadi. Kamida bitta til yoniq boʻlishi kerak.";
+"languages.order" = "Tartib:";
+"language.uz_new" = "Oʻzbekcha (yangi alifbo)";
+"language.uz_cyrl" = "Ўзбекча (кирилл)";
+"language.ru" = "Русский";
+"language.en" = "English";
+"language.kaa" = "Qaraqalpaqsha";
+
+/* Fon (spec §5b) */
+
+/* Holat kartasi va menyu (v1.3) */
+"status.ready.title" = "Klaviatura tayyor";
+"status.ready.subtitle" = "Terish vaqtida 🌐 tugmasini bosib «Yangi alifbo»ga oʻting.";
+"status.waiting.title" = "Klaviaturani yoqish";
+"status.waiting.subtitle" = "Toʻrt qadam, bir daqiqalik ish.";
+"status.access.title" = "Klaviatura qoʻshildi";
+"status.access.subtitle" = "Sozlamalar ishlashi uchun «Toʻliq ruxsat»ni yoqing.";
+"status.show.steps" = "Yoʻriqnomani koʻrsatish";
+"menu.layout" = "Terilma";
+"menu.languages" = "Tillar";
+"appearance.height" = "Klaviatura balandligi";
+"clipboard.title" = "Bufer";
+"clipboard.settings.clear" = "Buferni tozalash";
+"clipboard.settings.cleared" = "Bufer tozalandi.";
+"clipboard.settings.note" = "Nusxalangan matnlar klaviaturadagi bufer tugmasi ostida turadi. Mahkamlanmaganlari bir soatdan keyin oʻchadi, eng koʻpi 20 ta saqlanadi. Parol maydonidan nusxalanganlari saqlanmaydi. Bufer ishlashi uchun klaviaturaga «Toʻliq ruxsat» kerak.";
+
+/* Biz haqimizda */
+"about.menu" = "Biz haqimizda va yordam";
+"about.title" = "Biz haqimizda";
+"about.signature" = "Yangi alifbo by Kerakly Studio";
+"about.website" = "Veb-sayt";
+"about.other.apps" = "Boshqa dasturlarimiz";
+"about.support" = "Yordam";
+"about.report" = "Muammo haqida xabar berish";
+"about.channel" = "Telegram kanal";
+"about.instagram" = "Instagram";
+"about.share" = "Ilovani ulashish";
+"about.share.text" = "Oʻzbek tilidagi yangi alifbo uchun qulay klaviatura: Yangi alifbo. Yuklab oling:";
+"about.rate" = "Ilovani baholash";
+"about.changelog" = "Nima yangi";
+"about.privacy" = "Maxfiylik siyosati";
+"changelog.1" = "Endi gapiring, klaviatura oʻzi yozadi!";
+"changelog.2" = "Ovozli yozish (Beta): klaviaturadagi mikrofonni bosing va gapiring, matn darhol yangi alifboda paydo boʻladi. Tinish belgilari va bosh harflar ham oʻzi qoʻyiladi.";
+"changelog.3" = "Birinchi marta ilova bir marta ochiladi, keyin 5 daqiqa davomida ilovaga oʻtmasdan yozaverasiz. Vaqtni oʻzingiz tanlaysiz: 1, 5 yoki 15 daqiqa.";
+"changelog.4" = "Internetsiz ishlaydi: ovozingiz faqat telefoningizda qayta ishlanadi va hech qayerga yuborilmaydi. Model bir marta yuklab olinadi.";
+"changelog.5" = "Oʻzbekcha (lotin va kirill) va inglizcha tushunadi. Ilovadagi Yozish → Ovozli yozish boʻlimidan yoqing.";
+"changelog.6" = "Kichik xatoliklar tuzatildi.";
+
+"alphabet.more" = "Koʻproq koʻrsatish";
+"alphabet.less" = "Yashirish";
+
+/* Bildirishnomalar */
+"notif.title" = "Bildirishnomalar";
+"notif.menu.value" = "Yangiliklar va muhim yangilanishlar";
+"notif.menu.unread" = "Yangi: %d";
+"notif.empty" = "Hozircha xabarlar yoʻq";
+"notif.important" = "Muhim";
+"notif.off.body" = "Bildirishnomalar oʻchiq. Yangiliklarni oʻtkazib yubormaslik uchun yoqing.";
+"notif.enable" = "Yoqish";
+"notif.prompt.title" = "Bildirishnomalarni yoqing";
+"notif.prompt.body" = "Yangiliklar va muhim yangilanishlar haqida xabar beramiz. Reklama yubormaymiz.";
+"notif.prompt.enable" = "Yoqish";
+"notif.prompt.later" = "Keyinroq";
+"debug.test.crash" = "Test crash (debug)";
+
+/* Push status block (About) */
+"push.status.title" = "Push holati";
+"push.status.permission" = "Ruxsat";
+"push.status.apns" = "APNs ro'yxatdan o'tish";
+"push.status.fcm" = "FCM token";
+"push.status.topics" = "Topic obunasi";
+"push.yes.granted" = "berilgan";
+"push.no.granted" = "berilmagan";
+"push.yes" = "ha";
+"push.error" = "xato";
+"push.have" = "bor";
+"push.missing" = "yo'q";
+"push.done" = "bajarildi";
+"push.unknown" = "noma'lum";
+
+/* Yozish: takliflar va avto almashtirish */
+"typing.title" = "Yozish";
+"typing.suggestions" = "Soʻz takliflari";
+"typing.autocorrect" = "Avtomatik almashtirish";
+"typing.autocorrect.hint" = "Soʻz takliflarini yoqing";
+"typing.summary" = "sh, ch, oʻ, gʻ yozayotganingizdayoq yangi harflarga almashadi. Oʻchirish tugmasi oxirgi bosilgan belgini qaytaradi, chapdagi taklif esa soʻzni yozilganidek qoldiradi. Soʻzlaringiz faqat shu qurilmada saqlanadi.";
+"typing.clear" = "Oʻrganilgan soʻzlarni tozalash";
+"typing.cleared" = "Oʻrganilgan soʻzlar oʻchirildi";
+"sources.title" = "Lugʻat manbalari";
+"sources.uzcrawl" = "Tahrirchi, Apache-2.0";
+"sources.news" = "Kuriyozov va boshq., CC BY 4.0";
+"sources.commonvoice" = "Mozilla, CC0";
+
+/* Settings groups, clear confirmations */
+"try.type.text" = "Matn";
+"group.keyboard" = "Klaviatura";
+"group.feel" = "Sezish";
+"group.data" = "Maʼlumotlar";
+"alphabet.menu" = "Yangi alifbo haqida";
+"clear.words.title" = "Oʻrganilgan soʻzlar tozalansinmi?";
+"clear.words.body" = "Klaviatura yozganlaringizdan oʻrgangan soʻzlar va soʻz juftliklari oʻchiriladi. Takliflar yana noldan oʻrganiladi. Buni qaytarib boʻlmaydi.";
+"clear.clipboard.title" = "Bufer tozalansinmi?";
+"clear.clipboard.body" = "Nusxalangan matnlarning butun tarixi, mahkamlanganlari ham, oʻchiriladi. Buni qaytarib boʻlmaydi.";
+"clear.confirm.action" = "Tozalash";
+"clear.confirm.cancel" = "Bekor qilish";
+
+/* Qisqartmalar (replacer) */
+"typing.abbreviations" = "Qisqartmalar";
+"abbr.empty.title" = "Qisqartmalar yoʻq";
+"abbr.empty.body" = "Qisqa soʻz yozing — probel bosilganda u toʻliq matnga almashadi. Masalan: salam → Assalomu alaykum. Roʻyxatga hech narsa oldindan qoʻshilmaydi.";
+"abbr.hint" = "Oʻchirish uchun suring yoki uzoq bosing";
+"abbr.add" = "Qoʻshish";
+"abbr.field.shortcut" = "Qisqartma";
+"abbr.field.phrase" = "Matn";
+"abbr.new.title" = "Yangi qisqartma";
+"abbr.edit.title" = "Qisqartmani tahrirlash";
+"abbr.save" = "Saqlash";
+"abbr.delete" = "Oʻchirish";
+"abbr.delete.title" = "Qisqartma oʻchirilsinmi?";
+"abbr.cancel" = "Bekor qilish";
+"abbr.error.length" = "1–30 ta belgi boʻlsin";
+"abbr.error.characters" = "Faqat harflar va ʼ belgisi, probelsiz";
+"abbr.error.phrase" = "Matn boʻsh boʻlmasin, 500 belgigacha";
+"abbr.error.duplicate" = "Bunday qisqartma allaqachon bor";
+"abbr.system.title" = "iPhone sozlamalaridan";
+"abbr.system.footer" = "Sozlamalar > Umumiy > Klaviatura > Matnni almashtirish ichida tahrirlanadi.";
+"abbr.system.empty" = "iPhone matn almashtirishlari yoʻq.";
+"abbr.system.needs_full_access" = "iPhone matn almashtirishlarini koʻrsatish uchun klaviaturaga «Toʻliq ruxsat» bering. Ular Sozlamalar > Umumiy > Klaviatura > Matnni almashtirish ichida tahrirlanadi.";
+
+/* Ovozli yozish (Beta) */
+"voice.row.title" = "Ovozli yozish (Beta)";
+"voice.row.ready" = "Tayyor";
+"voice.row.off" = "Model yuklanmagan";
+"voice.title" = "Ovozli yozish (Beta)";
+"voice.model.title" = "Ovoz modeli";
+"voice.model.footer" = "Ovoz qurilmadan chiqmaydi: tanish shu telefonning oʻzida bajariladi. Model bir marta yuklanadi (taxminan 36 MB). Mikrofon tugmasi klaviaturada Toʻliq kirish yoqilgan boʻlsagina chiqadi.";
+"voice.state.missing" = "Model yuklanmagan";
+"voice.state.downloading" = "Yuklanmoqda…";
+"voice.state.unpacking" = "Tayyorlanmoqda…";
+"voice.state.ready" = "Model tayyor";
+"voice.state.failed" = "Yuklab boʻlmadi";
+"voice.download" = "Yuklab olish (36 MB)";
+"voice.retry" = "Qayta urinish";
+"voice.delete" = "Modelni oʻchirish";
+"voice.cancel" = "Bekor qilish";
+"voice.download.confirm.title" = "Model yuklansinmi?";
+"voice.download.confirm.message" = "Taxminan 36 MB. Wi-Fi orqali yuklash tavsiya etiladi.";
+"voice.download.confirm.action" = "Yuklash";
+"voice.error.network" = "Internetga ulanib, qayta urinib koʻring.";
+"voice.error.checksum" = "Yuklangan fayl notoʻgʻri, qayta urinib koʻring.";
+"voice.language" = "Til";
+"voice.start" = "Gapirishni boshlash";
+"voice.stop" = "Toʻxtatish";
+"voice.copy" = "Nusxalash";
+"voice.copied" = "Nusxalandi";
+"voice.status.idle" = "Mikrofonni bosing va gapiring";
+"voice.status.permission" = "Mikrofonga ruxsat bering";
+"voice.status.denied" = "Mikrofonga ruxsat berilmagan";
+"voice.status.loading" = "Tayyorlanmoqda…";
+"voice.status.listening" = "Tinglayapman… (jim boʻlsangiz tugaydi)";
+"voice.status.finishing" = "Yakunlanmoqda…";
+"voice.status.nothing" = "Hech narsa eshitilmadi. Qayta urinib koʻring";
+"voice.status.failed" = "Ovozni tanish ishlamadi";
+"voice.permission.open" = "Sozlamalarni ochish";
+"voice.credit.title" = "Ovozni tanish: tinyasr";
+"voice.credit.value" = "Dmytro Karaush, GPL-3.0";
+"voice.close" = "Yopish";
+"voice.session.footer" = "Klaviaturadagi mikrofon bir marta ilovani ochadi, keyin shu yerning oʻzida yozadi. Sessiya ochiq turganda mikrofon yoniq (toʻq sariq nuqta), lekin siz mikrofonni bosmaguningizcha ovoz tinglanmaydi va saqlanmaydi.";
+"voice.session.on" = "Sessiya ochiq";
+"voice.session.off" = "Mikrofon oʻchiq. Yoqish uchun bosing";
+"voice.session.timeout" = "Yopish vaqti";
+"voice.session.minutes" = "%d daqiqa";
+"voice.session.end" = "Mikrofonni oʻchirish";
+"voice.session.ready" = "Mikrofon tayyor. Klaviaturaga qayting va {mic} ni bosing";
+"voice.mic.spoken" = "mikrofon tugmasi";
+"voice.session.listening" = "Tinglayapman...";
+"voice.session.remaining" = "%@ dan keyin oʻchadi";
+"voice.session.begin" = "Mikrofonni yoqish";
+"voice.ready.title" = "Tayyor! Orqaga qayting";
+"voice.ready.hint" = "Chap yuqoridagi «◀ ilova nomi» tugmasini bosing";

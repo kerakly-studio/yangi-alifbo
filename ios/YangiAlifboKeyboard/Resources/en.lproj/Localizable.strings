@@ -1,0 +1,65 @@
+/* Yangi alifbo — keyboard extension */
+
+"key.shift" = "Shift";
+"key.backspace" = "Backspace";
+"key.globe" = "Next keyboard";
+"key.language" = "Switch language";
+"key.space" = "Space";
+"key.return" = "Return";
+
+"key.return.go" = "Go";
+"key.return.search" = "Search";
+"key.return.join" = "Join";
+"key.return.next" = "Next";
+"key.return.route" = "Route";
+"key.return.send" = "Send";
+"key.return.done" = "Done";
+"key.return.call" = "Call";
+"key.return.continue" = "Continue";
+
+/* Languages (spec §5a) */
+"language.uz_new" = "Uzbek (new alphabet)";
+"language.uz_cyrl" = "Uzbek (Cyrillic)";
+"language.ru" = "Russian";
+"language.en" = "English";
+"language.kaa" = "Karakalpak";
+"language.other_keyboard" = "Another keyboard…";
+
+/* Clipboard (v1.3) */
+"key.clipboard" = "Clipboard";
+"key.emoji" = "Emoji";
+"clipboard.title" = "Clipboard";
+"clipboard.close" = "Close";
+"clipboard.clear" = "Clear";
+"clipboard.empty" = "The clipboard is empty. Copy some text and it will show up here.";
+"clipboard.no.access" = "The clipboard needs Full Access for the keyboard. Settings → General → Keyboard → Keyboards → Yangi alifbo.";
+
+/* Emoji panel */
+"emoji.abc" = "ABC";
+"emoji.backspace" = "Delete";
+"emoji.cat.recents" = "Recent";
+"emoji.cat.faces" = "Smileys";
+"emoji.cat.people" = "People";
+"emoji.cat.animals" = "Animals";
+"emoji.cat.food" = "Food";
+"emoji.cat.travel" = "Travel";
+"emoji.cat.activities" = "Activities";
+"emoji.cat.objects" = "Objects";
+"emoji.cat.symbols" = "Symbols";
+"emoji.cat.flags" = "Flags";
+"emoji.recents.empty" = "none yet";
+"key.tab" = "Tab";
+"key.hideKeyboard" = "Hide keyboard";
+
+/* Emoji search */
+"emoji.search" = "Search emoji";
+"emoji.search.close" = "Close search";
+"emoji.search.empty" = "Nothing found";
+"emoji.search.loading" = "Loading…";
+
+/* Voice typing: the explanation before the app is opened */
+"voice.intro.title" = "Voice typing works through the app";
+"voice.intro.note" = "iPhone does not give keyboards a microphone. The app opens once, then you dictate for %d min without switching to it.";
+"voice.intro.start" = "Start";
+"voice.intro.skip" = "Don’t show again";
+"voice.intro.close" = "Close";

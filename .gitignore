@@ -1,4 +1,3 @@
-.DS_Store
 .idea/
 *.iml
 build/
@@ -16,3 +15,12 @@ google-services.json
 __pycache__/
 tools/lexicon/data/
 tools/lexicon/out/
+
+# iOS
+ios/Local.xcconfig
+ios/Frameworks/
+ios/*.xcodeproj/
+GoogleService-Info.plist
+*.xcarchive/
+*.log
+.DS_Store

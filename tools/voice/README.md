@@ -119,4 +119,28 @@ so spelling choices (қ/к, ъ, loanwords such as "Point Marion") count as error
 not comparable with the Cyrillic one: the model writes Latin as ö ş ç ğ, the FLEURS reference as o' sh ch g', and
 every such word is an error. Ten clips and one speaker group are a small sample.
 
+## iOS (the host app only)
+
+`tools/voice/build_tinyasr_ios.sh /path/to/tinyasr` checks out tinyasr `27a9038` and builds the C API for
+`aarch64-apple-ios` and `aarch64-apple-ios-sim` into `ios/Frameworks/Tinyasr.xcframework` (git-ignored, about 22 MB
+a slice). The host app links it; the keyboard extension never does (its memory limit is too small for the model).
+`ios/project.yml` has a pre-build check: without the XCFramework the build stops and says to run this script.
+The simulator slice is arm64 only (Apple-silicon Macs).
+
+Flow (warm session): the first 🎤 opens `yangialifbo://dictate`; the app starts a `.playAndRecord` session (mixing
+with other audio, `UIBackgroundModes: audio`), loads the model and says to go back. While it runs, 🎤 does not open the
+app: keyboard and app talk through `VoiceMailbox` (small files in the App Group plus Darwin notifications), and the
+words are written into the field as marked text (`VoiceFieldWriter`), with Android's stop rules. The app writes a
+heartbeat every 2 s while audio arrives; an older one than 5 s, or no answer in 1.5 s, and 🎤 opens the app again.
+The session closes after 1, 5 (default) or 15 unused minutes, or on a call, Siri or another recorder.
+
+Simulator (debug build): a 16 kHz mono 16-bit `Documents/voice/mic.wav` in the app's container is heard instead of
+the microphone; `touch` it to start it over. The layout decides the language (`qwerty_en` is English).
+
+## iOS build configurations
+
+Since 1.2.0 voice typing is in both `Debug` and `Release` (the `VOICE` compilation condition in
+`ios/project.yml`), so every iOS build needs `Tinyasr.xcframework`: run `build_tinyasr_ios.sh` first.
+The keyboard extension never links tinyasr.
+
 The test clips and raw measurement files mentioned above are not part of this repository.

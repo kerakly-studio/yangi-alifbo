@@ -1,4 +1,4 @@
-Yangi alifbo keyboard (Android)
+Yangi alifbo keyboard (Android and iOS)
 Copyright (C) Kerakly Studio
 
 This program is free software: you can redistribute it and/or modify it under the
@@ -40,10 +40,11 @@ Voice typing
 
 * tinyasr, Copyright (c) Dmytro Karaush, GPL-3.0-or-later
   https://github.com/dkaraush/tinyasr
-  Statically linked into libyangivoice.so. The exact source used is tag
+  Statically linked into libyangivoice.so (Android) and into the iOS app. The exact source used is tag
   yangi-alifbo-voice-v1 (commit 27a9038d667b49350b529dfcadb45c210f98be75) of the
   unchanged fork https://github.com/kerakly-studio/tinyasr. The speech model
   (uz.tzf.gz) is the file from that commit, under the same licence.
+  App Store distribution permission: https://github.com/dkaraush/tinyasr/issues/28
 
 * Silero VAD (silero_vad.onnx.gz), MIT License
   https://github.com/snakers4/silero-vad
@@ -67,6 +68,14 @@ Voice typing
   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
   SOFTWARE.
+
+Firebase
+========
+
+The iOS and Android apps link Google's Firebase SDKs (Crashlytics, Cloud Messaging),
+Apache License 2.0, fetched by the build and not part of this repository.
+https://github.com/firebase/firebase-ios-sdk
+https://github.com/firebase/firebase-android-sdk
 
 Emoji data
 ==========

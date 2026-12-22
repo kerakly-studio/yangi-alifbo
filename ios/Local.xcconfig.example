@@ -1,0 +1,13 @@
+// Copy to Local.xcconfig (git-ignored) and change the values, then run `xcodegen generate`.
+//
+// The default bundle ids and App Group may already be registered under another Apple
+// account; pick a prefix that is yours.
+
+// Bundle ids become com.example.yangialifbo.keyboard and ...keyboard.Keyboard.
+APP_BUNDLE_PREFIX = com.example.yangialifbo
+
+// Defaults to group.$(APP_BUNDLE_PREFIX).keyboard; uncomment only to choose another one.
+// APP_GROUP_ID = group.com.example.yangialifbo.keyboard
+
+// Your Apple team, so `xcodegen generate` keeps it (find it in Xcode > Settings > Accounts).
+// DEVELOPMENT_TEAM = YOUR_TEAM_ID

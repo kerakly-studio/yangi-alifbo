@@ -1,0 +1,65 @@
+/* Yangi alifbo — klaviatura kengaytmasi */
+
+"key.shift" = "Katta harf";
+"key.backspace" = "Oʻchirish";
+"key.globe" = "Klaviaturani almashtirish";
+"key.language" = "Tilni almashtirish";
+"key.space" = "Boʻsh joy";
+"key.return" = "Yangi qator";
+
+"key.return.go" = "Oʻtish";
+"key.return.search" = "Qidirish";
+"key.return.join" = "Qoʻshilish";
+"key.return.next" = "Keyingi";
+"key.return.route" = "Yoʻnalish";
+"key.return.send" = "Yuborish";
+"key.return.done" = "Bajarildi";
+"key.return.call" = "Qoʻngʻiroq";
+"key.return.continue" = "Davom etish";
+
+/* Tillar (spec §5a) */
+"language.uz_new" = "Oʻzbekcha (yangi alifbo)";
+"language.uz_cyrl" = "Ўзбекча (кирилл)";
+"language.ru" = "Русский";
+"language.en" = "English";
+"language.kaa" = "Qaraqalpaqsha";
+"language.other_keyboard" = "Boshqa klaviatura…";
+
+/* Bufer (v1.3) */
+"key.clipboard" = "Bufer";
+"key.emoji" = "Emoji";
+"clipboard.title" = "Bufer";
+"clipboard.close" = "Yopish";
+"clipboard.clear" = "Tozalash";
+"clipboard.empty" = "Bufer boʻsh. Biror matnni nusxalasangiz, shu yerda paydo boʻladi.";
+"clipboard.no.access" = "Bufer uchun klaviaturaga «Toʻliq ruxsat» (Full Access) kerak. Sozlamalar → Umumiy → Klaviatura → Klaviaturalar → Yangi alifbo.";
+
+/* Emoji panel */
+"emoji.abc" = "ABC";
+"emoji.backspace" = "Orqaga";
+"emoji.cat.recents" = "Oxirgilar";
+"emoji.cat.faces" = "Yuzlar";
+"emoji.cat.people" = "Odamlar";
+"emoji.cat.animals" = "Hayvonlar";
+"emoji.cat.food" = "Ovqat";
+"emoji.cat.travel" = "Sayohat";
+"emoji.cat.activities" = "Faoliyat";
+"emoji.cat.objects" = "Buyumlar";
+"emoji.cat.symbols" = "Belgilar";
+"emoji.cat.flags" = "Bayroqlar";
+"emoji.recents.empty" = "hozircha yoʻq";
+"key.tab" = "Tab";
+"key.hideKeyboard" = "Klaviaturani yopish";
+
+/* Emoji search */
+"emoji.search" = "Emoji qidirish";
+"emoji.search.close" = "Yopish";
+"emoji.search.empty" = "Topilmadi";
+"emoji.search.loading" = "Yuklanmoqda…";
+
+/* Voice typing: the explanation before the app is opened */
+"voice.intro.title" = "Ovozli yozish ilova orqali ishlaydi";
+"voice.intro.note" = "iPhone klaviaturalarga mikrofon bermaydi. Ilova bir marta ochiladi, keyin %d daqiqa ilovaga oʻtmasdan yozasiz.";
+"voice.intro.start" = "Boshlash";
+"voice.intro.skip" = "Endi koʻrsatma";
+"voice.intro.close" = "Yopish";

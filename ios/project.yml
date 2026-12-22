@@ -1,0 +1,212 @@
+# XcodeGen manifest — `xcodegen generate` turns this into YangiAlifbo.xcodeproj.
+# The .xcodeproj is NOT checked in: this file is the source of truth.
+#
+#   brew install xcodegen && cd ios && xcodegen generate && open YangiAlifbo.xcodeproj
+#
+name: YangiAlifbo
+
+options:
+  bundleIdPrefix: uz.yangialifbo
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+  developmentLanguage: uz
+  groupSortPosition: top
+  generateEmptyDirectories: false
+
+configs:
+  Debug: debug
+  Release: release
+
+# Bundle id prefix and App Group id come from here (and the optional, git-ignored
+# Local.xcconfig); nothing below hardcodes them.
+configFiles:
+  Debug: Config/Base.xcconfig
+  Release: Config/Base.xcconfig
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.2.0"
+    CURRENT_PROJECT_VERSION: "46"
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1,2"
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    GENERATE_INFOPLIST_FILE: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    CLANG_ENABLE_MODULES: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+  configs:
+    Debug:
+      # VOICE: voice typing (see tools/voice/README.md).
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG VOICE
+      SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+      ONLY_ACTIVE_ARCH: YES
+    Release:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: VOICE
+      SWIFT_COMPILATION_MODE: wholemodule
+      SWIFT_OPTIMIZATION_LEVEL: "-O"
+      VALIDATE_PRODUCT: YES
+
+# Crash reports and push only: no Analytics product is linked.
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: 11.6.0
+
+targets:
+  # ---------------------------------------------------------------- host app
+  YangiAlifbo:
+    type: application
+    platform: iOS
+    sources:
+      - path: YangiAlifbo
+        excludes:
+          - "Info.plist"
+          - "YangiAlifbo.entitlements"
+          - "Firebase/*.example"
+      # Shared with the extension: alphabet, preferences, palette, helpers.
+      - path: YangiAlifboKeyboard/Model
+      - path: YangiAlifboKeyboard/Settings
+      - path: YangiAlifboKeyboard/Theme
+      - path: YangiAlifboKeyboard/Support
+      # ClipboardStore (in Settings) uses it; the rest of Logic stays extension-only.
+      - path: YangiAlifboKeyboard/Logic/ClipboardPruner.swift
+    dependencies:
+      - target: YangiAlifboKeyboard
+        embed: true
+      - package: Firebase
+        product: FirebaseCrashlytics
+      - package: Firebase
+        product: FirebaseMessaging
+    # Uploads dSYMs so release crashes are symbolicated. Skipped in Debug, where
+    # collection is off anyway.
+    preBuildScripts:
+      - name: Check Tinyasr.xcframework
+        basedOnDependencyAnalysis: false
+        script: |
+          if [ ! -f "${SRCROOT}/Frameworks/Tinyasr.xcframework/Info.plist" ]; then
+            echo "error: Tinyasr.xcframework is missing. Run tools/voice/build_tinyasr_ios.sh /path/to/tinyasr (see tools/voice/README.md)."
+            exit 1
+          fi
+    postBuildScripts:
+      - name: Upload dSYMs to Crashlytics
+        script: |
+          if [ "${CONFIGURATION}" = "Debug" ]; then exit 0; fi
+          # No Firebase file (a build from the public source): nothing to upload to.
+          [ -f "${SRCROOT}/${TARGET_NAME}/Firebase/GoogleService-Info.plist" ] || exit 0
+          "${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run"
+        inputFiles:
+          - ${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}
+          - $(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)
+        basedOnDependencyAnalysis: false
+    settings:
+      base:
+        # The Crashlytics run script reads files outside the sandbox.
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_PREFIX).keyboard
+        INFOPLIST_FILE: YangiAlifbo/Info.plist
+        CODE_SIGN_ENTITLEMENTS: YangiAlifbo/YangiAlifbo.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CURRENT_PROJECT_VERSION: "46"
+        # tinyasr (static), built by tools/voice/build_tinyasr_ios.sh and not in git. Only the host app
+        # links it, never the keyboard extension.
+        "LIBRARY_SEARCH_PATHS[sdk=iphoneos*]": $(inherited) $(SRCROOT)/Frameworks/Tinyasr.xcframework/ios-arm64
+        "LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]": $(inherited) $(SRCROOT)/Frameworks/Tinyasr.xcframework/ios-arm64-simulator
+        "SWIFT_INCLUDE_PATHS[sdk=iphoneos*]": $(inherited) $(SRCROOT)/Frameworks/Tinyasr.xcframework/ios-arm64/Headers
+        "SWIFT_INCLUDE_PATHS[sdk=iphonesimulator*]": $(inherited) $(SRCROOT)/Frameworks/Tinyasr.xcframework/ios-arm64-simulator/Headers
+        OTHER_LDFLAGS: $(inherited) -ltinyasr
+
+  # ------------------------------------------------------- keyboard extension
+  YangiAlifboKeyboard:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: YangiAlifboKeyboard
+        excludes:
+          - "Info.plist"
+          - "YangiAlifboKeyboard.entitlements"
+          - "Firebase/*.example"
+      # The one emoji list both platforms bundle (generated by tools/emoji, not copied).
+      - path: ../emoji/emoji.txt
+        buildPhase: resources
+      # Search words for the same list (read only while the emoji search is open).
+      - path: ../emoji/emoji_search.txt
+        buildPhase: resources
+      # The one word list both platforms bundle (generated by tools/lexicon, not copied).
+      - path: ../android/app/src/main/assets/lexicon/uz.bin
+        buildPhase: resources
+      - path: ../android/app/src/main/assets/lexicon/foreign.txt
+        buildPhase: resources
+    # Crash reports only (no Messaging: push is the host app's job). Without Full Access
+    # the extension has no network, so its reports go out only when Full Access is on.
+    dependencies:
+      - package: Firebase
+        product: FirebaseCrashlytics
+    postBuildScripts:
+      - name: Upload dSYMs to Crashlytics
+        script: |
+          if [ "${CONFIGURATION}" = "Debug" ]; then exit 0; fi
+          # No Firebase file (a build from the public source): nothing to upload to.
+          [ -f "${SRCROOT}/${TARGET_NAME}/Firebase/GoogleService-Info.plist" ] || exit 0
+          "${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run"
+        inputFiles:
+          - ${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}
+          - $(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)
+        basedOnDependencyAnalysis: false
+    settings:
+      base:
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_PREFIX).keyboard.Keyboard
+        INFOPLIST_FILE: YangiAlifboKeyboard/Info.plist
+        CODE_SIGN_ENTITLEMENTS: YangiAlifboKeyboard/YangiAlifboKeyboard.entitlements
+        SKIP_INSTALL: YES
+        CURRENT_PROJECT_VERSION: "46"
+
+  # ------------------------------------------------------------- unit tests
+  # Pure types only (layout, palettes, gestures, input rules): the sources are
+  # compiled into the test bundle, so no host app has to launch.
+  YangiAlifboTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: YangiAlifboTests
+      # Pure notification rules (parsing, prompt policy); no UI.
+      - path: YangiAlifbo/Notifications/Logic
+      # Pure voice rules (silence check, the words tinyasr returns); the recognizer itself is not linked.
+      - path: YangiAlifbo/Voice/Logic
+      - path: YangiAlifboKeyboard/Model
+      - path: YangiAlifboKeyboard/Logic
+      - path: YangiAlifboKeyboard/Settings
+      - path: YangiAlifboKeyboard/Theme
+      - path: YangiAlifboKeyboard/Support
+      - path: YangiAlifboKeyboard/Suggest
+      - path: ../android/app/src/main/assets/lexicon/uz.bin
+        buildPhase: resources
+      - path: ../android/app/src/main/assets/lexicon/foreign.txt
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_PREFIX).keyboard.Tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
+
+schemes:
+  YangiAlifbo:
+    build:
+      targets:
+        YangiAlifbo: all
+        YangiAlifboKeyboard: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - YangiAlifboTests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

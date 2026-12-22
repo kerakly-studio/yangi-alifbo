@@ -1,0 +1,234 @@
+/* Yangi alifbo — приложение */
+
+"app.title" = "Yangi alifbo";
+"app.description" = "28 букв и знак тутук. На клавиатуре нет w и c: вместо них ş и ç, вместо oʻ: ö, вместо gʻ: ğ.";
+
+"enable.step.1" = "Нажмите «Открыть настройки» ниже.";
+"enable.step.2" = "Откройте «Клавиатуры».";
+"enable.step.3" = "Включите «Yangi alifbo».";
+"enable.step.4" = "Включите «Разрешить полный доступ».";
+"enable.step.4.note" = "Затем нажмите на поле ниже и переключитесь на «Yangi alifbo» кнопкой 🌐.";
+"enable.button" = "Открыть настройки";
+
+"try.placeholder" = "Введите текст здесь";
+"try.clear" = "Очистить";
+
+"settings.haptics" = "Вибрация";
+"settings.sound" = "Звук клавиш";
+"settings.double.space" = "Двойной пробел: точка";
+"settings.theme" = "Тема";
+
+"theme.system" = "Как в системе";
+"theme.light" = "Светлая";
+"theme.dark" = "Тёмная";
+
+"alphabet.title" = "Новый алфавит";
+"alphabet.legacy.title" = "СТАРОЕ → НОВОЕ";
+
+"warning.app.group" = "App Group не найдена: настройки не доходят до клавиатуры. Добавьте возможность App Groups в Xcode.";
+
+/* Выбор раскладки (spec §2) */
+"layout.footer" = "Выбранная раскладка применяется к клавиатуре сразу. В раскладках без W и C долгое нажатие на Ç даёт C, а на V: W (для www. и email).";
+
+"layout.classic_uz.title" = "Классическая";
+"layout.classic_uz.subtitle" = "Порядок Gboard, без W и C. w→ş, c→ç, oʻ→ö, gʻ→ğ.";
+"layout.alphabet_wc.title" = "По алфавиту · с W и C";
+"layout.alphabet_wc.subtitle" = "Новые буквы рядом с основой: O→Ö, S→Ş, G→Ğ, C→Ç.";
+"layout.qwerty_wc.title" = "QWERTY · с W и C";
+"layout.qwerty_wc.subtitle" = "Обычный QWERTY, Ş и Ç в нижнем ряду.";
+"layout.alphabet_uz.title" = "По алфавиту · только узбекский алфавит";
+"layout.alphabet_uz.subtitle" = "28 букв, без W и C. Новые буквы рядом с основой.";
+"layout.qwerty_uz.title" = "QWERTY · только узбекский алфавит (по умолчанию)";
+"layout.qwerty_uz.subtitle" = "28 букв, без W и C. Ş в верхнем ряду, Ö в нижнем.";
+
+/* Новые раскладки (spec §2) */
+"layout.abc_uz.title" = "Строго по алфавиту";
+"layout.abc_uz.subtitle" = "28 букв подряд от A до Z, проще всего запомнить.";
+"layout.abc_wc.title" = "Строго по алфавиту · с W и C";
+"layout.abc_wc.subtitle" = "30 букв по алфавиту, включая W и C.";
+"layout.qwerty_en.title" = "Английская (QWERTY)";
+"layout.qwerty_en.subtitle" = "Обычная QWERTY с апострофом. Удерживайте S, C, G, O: Ş, Ç, Ğ, Ö";
+
+/* Высота клавиатуры (spec §4) */
+
+/* Языки (spec §5a) */
+"languages.footer" = "Кнопка глобуса переключает только включённые языки; при удержании открывается список. Хотя бы один язык должен быть включён.";
+"languages.order" = "Порядок:";
+"language.uz_new" = "Узбекский (новый алфавит)";
+"language.uz_cyrl" = "Ўзбекча (кирилл)";
+"language.ru" = "Русский";
+"language.en" = "English";
+"language.kaa" = "Каракалпакский";
+
+/* Фон (spec §5b) */
+
+/* Карточка состояния и меню (v1.3) */
+"status.ready.title" = "Клавиатура готова";
+"status.ready.subtitle" = "При вводе нажмите 🌐 и выберите «Yangi alifbo».";
+"status.waiting.title" = "Включить клавиатуру";
+"status.waiting.subtitle" = "Четыре шага, меньше минуты.";
+"status.access.title" = "Клавиатура добавлена";
+"status.access.subtitle" = "Включите полный доступ, чтобы работали настройки.";
+"status.show.steps" = "Показать инструкцию";
+"menu.layout" = "Раскладка";
+"menu.languages" = "Языки";
+"appearance.height" = "Высота клавиатуры";
+"clipboard.title" = "Буфер обмена";
+"clipboard.settings.clear" = "Очистить буфер";
+"clipboard.settings.cleared" = "Буфер очищен.";
+"clipboard.settings.note" = "Скопированные тексты доступны по кнопке буфера на клавиатуре. Незакреплённые удаляются через час, хранится не более 20. Из полей пароля ничего не сохраняется. Для работы буфера клавиатуре нужен «Полный доступ».";
+
+/* О нас */
+"about.menu" = "О нас и поддержка";
+"about.title" = "О нас";
+"about.signature" = "Yangi alifbo by Kerakly Studio";
+"about.website" = "Сайт";
+"about.other.apps" = "Другие наши приложения";
+"about.support" = "Поддержка";
+"about.report" = "Сообщить о проблеме";
+"about.channel" = "Telegram-канал";
+"about.instagram" = "Instagram";
+"about.share" = "Поделиться приложением";
+"about.share.text" = "Удобная клавиатура для нового узбекского алфавита: Yangi alifbo. Скачать:";
+"about.rate" = "Оценить приложение";
+"about.changelog" = "Что нового";
+"about.privacy" = "Политика конфиденциальности";
+"changelog.1" = "Теперь просто говорите, а клавиатура напечатает!";
+"changelog.2" = "Голосовой ввод (Бета): нажмите на микрофон на клавиатуре и говорите, текст сразу появится на новом алфавите. Знаки препинания и заглавные буквы расставляются сами.";
+"changelog.3" = "В первый раз приложение откроется один раз, затем 5 минут можно диктовать, не переходя в него. Время выбираете вы: 1, 5 или 15 минут.";
+"changelog.4" = "Работает без интернета: ваш голос обрабатывается только на телефоне и никуда не отправляется. Модель загружается один раз.";
+"changelog.5" = "Понимает узбекский (латиница и кириллица) и английский. Включите в приложении: «Набор → Голосовой ввод».";
+"changelog.6" = "Исправлены мелкие ошибки.";
+
+"alphabet.more" = "Показать больше";
+"alphabet.less" = "Скрыть";
+
+/* Уведомления */
+"notif.title" = "Уведомления";
+"notif.menu.value" = "Новости и важные обновления";
+"notif.menu.unread" = "Новых: %d";
+"notif.empty" = "Пока сообщений нет";
+"notif.important" = "Важно";
+"notif.off.body" = "Уведомления выключены. Включите, чтобы не пропустить новости.";
+"notif.enable" = "Включить";
+"notif.prompt.title" = "Включите уведомления";
+"notif.prompt.body" = "Мы сообщим о новостях и важных обновлениях. Рекламы не будет.";
+"notif.prompt.enable" = "Включить";
+"notif.prompt.later" = "Позже";
+"debug.test.crash" = "Test crash (debug)";
+
+/* Push status block (About) */
+"push.status.title" = "Статус push";
+"push.status.permission" = "Разрешение";
+"push.status.apns" = "Регистрация APNs";
+"push.status.fcm" = "FCM-токен";
+"push.status.topics" = "Подписка на топики";
+"push.yes.granted" = "выдано";
+"push.no.granted" = "не выдано";
+"push.yes" = "да";
+"push.error" = "ошибка";
+"push.have" = "есть";
+"push.missing" = "нет";
+"push.done" = "выполнено";
+"push.unknown" = "неизвестно";
+
+/* Yozish: takliflar va avto almashtirish */
+"typing.title" = "Набор";
+"typing.suggestions" = "Подсказки слов";
+"typing.autocorrect" = "Автозамена";
+"typing.autocorrect.hint" = "Включите подсказки слов";
+"typing.summary" = "sh, ch, o' и g' заменяются новыми буквами прямо во время набора. Клавиша удаления отменяет последнее нажатие, а левая подсказка оставляет слово как набрано. Ваши слова хранятся только на этом устройстве.";
+"typing.clear" = "Удалить выученные слова";
+"typing.cleared" = "Выученные слова удалены";
+"sources.title" = "Источники словаря";
+"sources.uzcrawl" = "Tahrirchi, Apache-2.0";
+"sources.news" = "Курьёзов и др., CC BY 4.0";
+"sources.commonvoice" = "Mozilla, CC0";
+
+/* Settings groups, clear confirmations */
+"try.type.text" = "Текст";
+"group.keyboard" = "Клавиатура";
+"group.feel" = "Отклик";
+"group.data" = "Данные";
+"alphabet.menu" = "О новом алфавите";
+"clear.words.title" = "Удалить выученные слова?";
+"clear.words.body" = "Слова и пары слов, которые клавиатура выучила по вашему набору, будут удалены. Подсказки начнут учиться заново. Это нельзя отменить.";
+"clear.clipboard.title" = "Очистить буфер обмена?";
+"clear.clipboard.body" = "Вся история скопированного текста будет удалена, в том числе закреплённое. Это нельзя отменить.";
+"clear.confirm.action" = "Очистить";
+"clear.confirm.cancel" = "Отмена";
+
+/* Qisqartmalar (replacer) */
+"typing.abbreviations" = "Сокращения";
+"abbr.empty.title" = "Сокращений пока нет";
+"abbr.empty.body" = "Введите короткое слово — по пробелу оно заменится полным текстом. Например: salam → Assalomu alaykum. В список ничего не добавляется само.";
+"abbr.hint" = "Смахните или удерживайте, чтобы удалить";
+"abbr.add" = "Добавить";
+"abbr.field.shortcut" = "Сокращение";
+"abbr.field.phrase" = "Текст";
+"abbr.new.title" = "Новое сокращение";
+"abbr.edit.title" = "Изменить сокращение";
+"abbr.save" = "Сохранить";
+"abbr.delete" = "Удалить";
+"abbr.delete.title" = "Удалить сокращение?";
+"abbr.cancel" = "Отмена";
+"abbr.error.length" = "От 1 до 30 символов";
+"abbr.error.characters" = "Только буквы и знак ʼ, без пробелов";
+"abbr.error.phrase" = "Текст не должен быть пустым, до 500 символов";
+"abbr.error.duplicate" = "Такое сокращение уже есть";
+"abbr.system.title" = "Из настроек iPhone";
+"abbr.system.footer" = "Меняется в Настройки > Основные > Клавиатура > Замена текста.";
+"abbr.system.empty" = "Замен текста iPhone нет.";
+"abbr.system.needs_full_access" = "Дайте клавиатуре «Полный доступ», чтобы здесь показывались замены текста iPhone. Они меняются в Настройки > Основные > Клавиатура > Замена текста.";
+
+/* Голосовой ввод (Beta) */
+"voice.row.title" = "Голосовой ввод (Beta)";
+"voice.row.ready" = "Готов";
+"voice.row.off" = "Модель не загружена";
+"voice.title" = "Голосовой ввод (Beta)";
+"voice.model.title" = "Голосовая модель";
+"voice.model.footer" = "Голос не покидает устройство: распознавание идёт на самом телефоне. Модель загружается один раз (около 36 МБ). Кнопка микрофона на клавиатуре появляется только при включённом «Полном доступе».";
+"voice.state.missing" = "Модель не загружена";
+"voice.state.downloading" = "Загрузка…";
+"voice.state.unpacking" = "Подготовка…";
+"voice.state.ready" = "Модель готова";
+"voice.state.failed" = "Не удалось загрузить";
+"voice.download" = "Загрузить (36 МБ)";
+"voice.retry" = "Повторить";
+"voice.delete" = "Удалить модель";
+"voice.cancel" = "Отмена";
+"voice.download.confirm.title" = "Загрузить модель?";
+"voice.download.confirm.message" = "Около 36 МБ. Лучше по Wi-Fi.";
+"voice.download.confirm.action" = "Загрузить";
+"voice.error.network" = "Подключитесь к интернету и повторите.";
+"voice.error.checksum" = "Загруженный файл повреждён, повторите.";
+"voice.language" = "Язык";
+"voice.start" = "Начать говорить";
+"voice.stop" = "Стоп";
+"voice.copy" = "Копировать";
+"voice.copied" = "Скопировано";
+"voice.status.idle" = "Нажмите на микрофон и говорите";
+"voice.status.permission" = "Разрешите микрофон";
+"voice.status.denied" = "Доступ к микрофону выключен";
+"voice.status.loading" = "Подготовка…";
+"voice.status.listening" = "Слушаю… (закончится, когда вы замолчите)";
+"voice.status.finishing" = "Завершаю…";
+"voice.status.nothing" = "Ничего не слышно. Повторите";
+"voice.status.failed" = "Распознавание не сработало";
+"voice.permission.open" = "Открыть настройки";
+"voice.credit.title" = "Распознавание речи: tinyasr";
+"voice.credit.value" = "Dmytro Karaush, GPL-3.0";
+"voice.close" = "Закрыть";
+"voice.session.footer" = "Микрофон на клавиатуре открывает приложение один раз, а дальше диктовка идёт прямо в поле. Пока сессия открыта, микрофон включён (оранжевая точка), но звук не слушается и не сохраняется, пока вы не нажмёте микрофон на клавиатуре.";
+"voice.session.on" = "Сессия открыта";
+"voice.session.off" = "Микрофон выключен. Нажмите, чтобы включить";
+"voice.session.timeout" = "Время до выключения";
+"voice.session.minutes" = "%d мин";
+"voice.session.end" = "Выключить микрофон";
+"voice.session.ready" = "Микрофон готов. Вернитесь к клавиатуре и нажмите {mic}";
+"voice.mic.spoken" = "кнопку микрофона";
+"voice.session.listening" = "Слушаю...";
+"voice.session.remaining" = "Выключится через %@";
+"voice.session.begin" = "Включить микрофон";
+"voice.ready.title" = "Готово! Вернитесь назад";
+"voice.ready.hint" = "Нажмите «◀ название приложения» слева вверху";
