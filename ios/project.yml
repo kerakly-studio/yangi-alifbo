@@ -28,7 +28,7 @@ settings:
   base:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "1.2.0"
-    CURRENT_PROJECT_VERSION: "46"
+    CURRENT_PROJECT_VERSION: "47"
     CODE_SIGN_STYLE: Automatic
     TARGETED_DEVICE_FAMILY: "1,2"
     IPHONEOS_DEPLOYMENT_TARGET: "15.0"
@@ -109,7 +109,7 @@ targets:
         CODE_SIGN_ENTITLEMENTS: YangiAlifbo/YangiAlifbo.entitlements
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
-        CURRENT_PROJECT_VERSION: "46"
+        CURRENT_PROJECT_VERSION: "47"
         # tinyasr (static), built by tools/voice/build_tinyasr_ios.sh and not in git. Only the host app
         # links it, never the keyboard extension.
         "LIBRARY_SEARCH_PATHS[sdk=iphoneos*]": $(inherited) $(SRCROOT)/Frameworks/Tinyasr.xcframework/ios-arm64
@@ -162,7 +162,7 @@ targets:
         INFOPLIST_FILE: YangiAlifboKeyboard/Info.plist
         CODE_SIGN_ENTITLEMENTS: YangiAlifboKeyboard/YangiAlifboKeyboard.entitlements
         SKIP_INSTALL: YES
-        CURRENT_PROJECT_VERSION: "46"
+        CURRENT_PROJECT_VERSION: "47"
 
   # ------------------------------------------------------------- unit tests
   # Pure types only (layout, palettes, gestures, input rules): the sources are
